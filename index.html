@@ -1,10 +1,20 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>IT Core - Professional IT Solutions & Services</title>
-    <meta name="description" content="IT Core specializes in professional IT solutions and security - Network services, technical support, and monitoring systems">
+    <title>IT CORE | بنية تحتية ودعم فني في القاهرة</title>
+    <meta name="description" content="IT CORE بتشغّل وتحمي البنية التحتية لعيادات ومكاتب ومدارس ومصانع في القاهرة. سيرفرات، شبكات، Microsoft 365، باك أب، ودعم بيرد فعلًا.">
+    <meta name="theme-color" content="#04101a">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="IT CORE">
+    <meta property="og:locale" content="ar_EG">
+    <meta property="og:url" content="https://www.itcore-eg.com/">
+    <meta property="og:title" content="IT CORE | بنية تحتية ودعم فني في القاهرة">
+    <meta property="og:description" content="سيرفرات، شبكات، Microsoft 365، باك أب، ودعم على مدار الساعة لشركات لحد 300 مستخدم في القاهرة.">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="IT CORE | بنية تحتية ودعم فني في القاهرة">
+    <meta name="twitter:description" content="سيرفرات، شبكات، Microsoft 365، باك أب، ودعم على مدار الساعة لشركات لحد 300 مستخدم في القاهرة.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@100;200;300;400;500;600;700&family=Cairo:wght@200;300;400;600;700;900&display=swap" rel="stylesheet">
@@ -23,9 +33,10 @@
         }
 
         :root {
-            --primary: hsl(0, 85%, 45%);
-            --primary-dark: hsl(0, 85%, 35%);
-            --primary-light: hsl(0, 85%, 55%);
+            --primary: #1FD3C0;
+            --primary-dark: #14A99B;
+            --primary-light: #6FEFE2;
+            --ink: #04101a;
             --black: hsl(0, 0%, 8%);
             --dark-bg: hsl(0, 0%, 12%);
             --darker-bg: hsl(0, 0%, 5%);
@@ -119,8 +130,9 @@
 
         .logo-name {
             font-size: 1.5rem;
-            font-weight: bold;
-            color: var(--primary);
+            font-weight: 800;
+            letter-spacing: .18em;
+            color: #eef6fa;
         }
 
         .logo-subtitle {
@@ -197,7 +209,11 @@
             inset: 0;
             opacity: 0;
             transition: opacity 500ms ease-in-out;
+            background: radial-gradient(120% 90% at 80% 10%, #12405a 0%, #071a26 60%, #04101a 100%);
         }
+
+        .slide.s2 { background: radial-gradient(120% 90% at 20% 15%, #0f3a4d 0%, #061722 65%, #04101a 100%); }
+        .slide.s3 { background: radial-gradient(120% 90% at 50% 0%, #123f52 0%, #071b28 60%, #04101a 100%); }
 
         .slide.active {
             opacity: 1;
@@ -212,11 +228,11 @@
         .slide-overlay {
             position: absolute;
             inset: 0;
-            background: linear-gradient(to right, rgba(13,13,13,0.9) 0%, rgba(197,18,18,0.3) 50%, rgba(13,13,13,0.9) 100%);
+            background: linear-gradient(to right, rgba(4,16,26,0.88) 0%, rgba(4,16,26,0.35) 55%, rgba(4,16,26,0.88) 100%);
         }
 
         [dir="rtl"] .slide-overlay {
-            background: linear-gradient(to left, rgba(13,13,13,0.9) 0%, rgba(197,18,18,0.3) 50%, rgba(13,13,13,0.9) 100%);
+            background: linear-gradient(to left, rgba(4,16,26,0.88) 0%, rgba(4,16,26,0.35) 55%, rgba(4,16,26,0.88) 100%);
         }
 
         .slide-content {
@@ -229,8 +245,12 @@
         .slide-inner {
             max-width: 1280px;
             margin: 0 auto;
-            padding: 0 1.5rem;
+            padding: 0 6rem;
             width: 100%;
+        }
+
+        @media (max-width: 900px) {
+            .slide-inner { padding: 0 1.2rem; }
         }
 
         .slide-text {
@@ -257,7 +277,7 @@
 
         .btn-primary {
             background-color: var(--primary);
-            color: white;
+            color: #04101a;
             padding: 1rem 2.5rem;
             font-size: 1.125rem;
             font-weight: 600;
@@ -270,7 +290,7 @@
         .btn-primary:hover {
             background-color: var(--primary-dark);
             transform: translateY(-2px);
-            box-shadow: 0 10px 30px rgba(197, 18, 18, 0.4);
+            box-shadow: 0 10px 30px rgba(31, 211, 192, 0.4);
         }
 
         .slider-arrow {
@@ -280,7 +300,7 @@
             width: 48px;
             height: 48px;
             border-radius: 50%;
-            background: rgba(197, 18, 18, 0.3);
+            background: rgba(31, 211, 192, 0.3);
             backdrop-filter: blur(8px);
             border: 1px solid var(--primary);
             color: white;
@@ -405,13 +425,14 @@
         }
 
         .stat-card {
-            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            background: linear-gradient(135deg, #0b2a3d 0%, #123f52 100%);
+            border: 1px solid rgba(31, 211, 192, .35);
             color: white;
             padding: 1.5rem;
             border-radius: 15px;
             text-align: center;
-            box-shadow: 0 10px 30px rgba(197, 18, 18, 0.3);
-            border: 1px solid rgba(197, 18, 18, 0.3);
+            box-shadow: 0 10px 30px rgba(31, 211, 192, 0.3);
+            border: 1px solid rgba(31, 211, 192, 0.3);
         }
 
         .stat-number {
@@ -431,6 +452,12 @@
             padding: 5rem 0;
         }
 
+        .services-note {
+            text-align: center;
+            margin-top: 2.5rem;
+            color: rgba(255,255,255,.72);
+        }
+
         .services-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
@@ -442,14 +469,14 @@
             background: var(--dark-bg);
             padding: 2rem;
             border-radius: 20px;
-            border: 1px solid rgba(197, 18, 18, 0.3);
+            border: 1px solid rgba(31, 211, 192, 0.3);
             box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
             transition: all 0.3s ease;
         }
 
         .service-card:hover {
             transform: translateY(-10px);
-            box-shadow: 0 25px 60px rgba(197, 18, 18, 0.4);
+            box-shadow: 0 25px 60px rgba(31, 211, 192, 0.4);
             border-color: var(--primary);
         }
 
@@ -499,14 +526,14 @@
             background: var(--black);
             border-radius: 20px;
             overflow: hidden;
-            border: 1px solid rgba(197, 18, 18, 0.3);
+            border: 1px solid rgba(31, 211, 192, 0.3);
             box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
             transition: all 0.3s ease;
         }
 
         .project-card:hover {
             transform: translateY(-5px);
-            box-shadow: 0 20px 50px rgba(197, 18, 18, 0.4);
+            box-shadow: 0 20px 50px rgba(31, 211, 192, 0.4);
             border-color: var(--primary);
         }
 
@@ -524,6 +551,25 @@
 
         .project-card:hover .project-image img {
             transform: scale(1.05);
+        }
+
+        .project-icon {
+            height: 140px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #0b2a3d 0%, #123f52 100%);
+        }
+
+        .project-icon i {
+            font-size: 3rem;
+            color: var(--primary);
+        }
+
+        .projects-note {
+            text-align: center;
+            margin-top: 2.5rem;
+            color: rgba(255,255,255,.72);
         }
 
         .project-content {
@@ -550,13 +596,13 @@
         }
 
         .project-tag {
-            background: rgba(197, 18, 18, 0.2);
+            background: rgba(31, 211, 192, 0.2);
             color: var(--primary-light);
             padding: 0.3rem 0.8rem;
             border-radius: 20px;
             font-size: 0.8rem;
             font-weight: 600;
-            border: 1px solid rgba(197, 18, 18, 0.3);
+            border: 1px solid rgba(31, 211, 192, 0.3);
         }
 
         /* Contact Section */
@@ -634,7 +680,7 @@
             background: var(--dark-bg);
             padding: 2.5rem;
             border-radius: 20px;
-            border: 1px solid rgba(197, 18, 18, 0.3);
+            border: 1px solid rgba(31, 211, 192, 0.3);
             box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
         }
 
@@ -689,7 +735,7 @@
 
         .btn-submit:hover {
             transform: scale(1.02);
-            box-shadow: 0 10px 30px rgba(197, 18, 18, 0.5);
+            box-shadow: 0 10px 30px rgba(31, 211, 192, 0.5);
         }
 
         /* Footer */
@@ -782,6 +828,41 @@
                 grid-template-columns: 1fr;
             }
         }
+
+        /* mobile fixes: navbar must not wrap or overflow in RTL */
+        .navbar-container { overflow: hidden; }
+        .logo { min-width: 0; flex-shrink: 0; }
+        .logo-name { white-space: nowrap; }
+        .logo-subtitle { white-space: nowrap; }
+
+        @media (max-width: 768px) {
+            .logo-name { font-size: 1.05rem; letter-spacing: .12em; }
+            .logo-subtitle { font-size: .58rem; letter-spacing: .04em; }
+            .navbar-container { gap: .5rem; padding: 0 .75rem; }
+            .nav-right .social-links { display: none; }
+            .lang-toggle { font-size: .72rem; padding: .35rem .55rem; }
+            .slide-inner { padding: 0 1.1rem; }
+            .slide-title { font-size: 1.9rem; }
+        }
+
+        .stat-number { direction: ltr; unicode-bidi: isolate; }
+        .projects-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        @media (max-width: 768px) {
+            .projects-grid { grid-template-columns: 1fr; }
+        }
+
+        a[href^="tel:"], a[href^="mailto:"], a[href^="https://wa.me/"] { direction: ltr; unicode-bidi: isolate; display: inline-block; }
+
+        /* hero containment on small screens: text stays inside the viewport, arrows out of the text */
+        @media (max-width: 900px) {
+            .slide-content { padding: 0 1.5rem; box-sizing: border-box; }
+            .slide-inner { padding: 0; width: 100%; max-width: 100%; }
+            .slide-text { max-width: 100%; }
+            .slide-title { font-size: clamp(1.6rem, 7vw, 2.2rem); line-height: 1.35; }
+            .slide-description { max-width: 100%; font-size: 1rem; line-height: 1.7; overflow-wrap: break-word; word-break: normal; }
+            .slider-arrow { display: none; }
+            .btn-primary { max-width: 100%; }
+        }
     </style>
 </head>
 <body>
@@ -789,25 +870,27 @@
     <nav class="navbar">
         <div class="navbar-container">
             <div class="logo">
-                <img src="https://i.postimg.cc/FztCXZhr/Whats-App-Image-2025-10-04-at-1-59-02-AM.jpg" alt="IT Core Logo" class="logo-image">
                 <div class="logo-text">
                     <span class="logo-name" data-translate="logoName">IT CORE</span>
-                    <div class="logo-subtitle" data-translate="logoSubtitle">Professional IT Solutions</div>
+                    <div class="logo-subtitle" data-translate="logoSubtitle">Run · Protect · Build</div>
                 </div>
             </div>
             
             <ul class="nav-menu">
-                <li><a href="#home" data-translate="navHome">Home</a></li>
-                <li><a href="#about" data-translate="navAbout">About Us</a></li>
-                <li><a href="#services" data-translate="navServices">Services</a></li>
-                <li><a href="#projects" data-translate="navProjects">Projects</a></li>
-                <li><a href="#contact" data-translate="navContact">Contact</a></li>
+                <li><a href="#home" data-translate="navHome">الرئيسية</a></li>
+                <li><a href="#about" data-translate="navAbout">مين إحنا</a></li>
+                <li><a href="#services" data-translate="navServices">الخدمات</a></li>
+                <li><a href="#projects" data-translate="navProjects">أول شهر معانا</a></li>
+                <li><a href="#contact" data-translate="navContact">كلمنا</a></li>
             </ul>
 
             <div class="nav-right">
                 <div class="social-links">
-                    <a href="https://www.facebook.com/people/IT-Core/61577376717146/" target="_blank">
+                    <a href="https://www.facebook.com/people/IT-Core/61577376717146/" target="_blank" aria-label="Facebook">
                         <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/company/it-core-eg/" target="_blank" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
                     </a>
                     <a href="https://wa.me/201095363315" target="_blank">
                         <i class="fab fa-whatsapp"></i>
@@ -815,7 +898,7 @@
                 </div>
                 <button class="lang-toggle" onclick="toggleLanguage()">
                     <i class="fas fa-language"></i>
-                    <span id="langText">عربي</span>
+                    <span id="langText">English</span>
                 </button>
                 <button class="menu-toggle" onclick="toggleMobileMenu()">
                     <i class="fas fa-bars"></i>
@@ -828,53 +911,50 @@
     <div id="home" class="hero-slider">
         <!-- Slide 1 -->
         <div class="slide active">
-            <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1920&h=1080&fit=crop" alt="IT Solutions" class="slide-image">
             <div class="slide-overlay"></div>
             <div class="slide-content">
                 <div class="slide-inner">
                     <div class="slide-text">
                         <h1 class="slide-title">
-                            <span data-translate="hero1Title1">Welcome to </span>
-                            <span class="highlight" data-translate="hero1Title2">IT Core</span>
+                            <span data-translate="hero1Title1">بنية تحتية </span>
+                            <span class="highlight" data-translate="hero1Title2">بتفضل شغالة.</span>
                         </h1>
-                        <p class="slide-description" data-translate="hero1Desc">We provide professional IT solutions to help businesses and medical centers secure and operate their systems with high efficiency.</p>
-                        <button class="btn-primary" onclick="window.location.href='#contact'" data-translate="hero1Btn">Contact Us Now</button>
+                        <p class="slide-description" data-translate="hero1Desc">سيرفرات، شبكات، Microsoft 365 وباك أب لشركات لحد 300 مستخدم في القاهرة. وفيه حد بيرد لما تقع.</p>
+                        <button class="btn-primary" onclick="window.location.href='#contact'" data-translate="hero1Btn">كلمنا على واتساب</button>
                     </div>
                 </div>
             </div>
         </div>
 
         <!-- Slide 2 -->
-        <div class="slide">
-            <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=1920&h=1080&fit=crop" alt="Technical Support" class="slide-image">
+        <div class="slide s2">
             <div class="slide-overlay"></div>
             <div class="slide-content">
                 <div class="slide-inner">
                     <div class="slide-text">
-                        <h1 class="slide-title">
-                            <span data-translate="hero2Title1">Fast Technical </span>
-                            <span class="highlight" data-translate="hero2Title2">Support</span>
-                        </h1>
-                        <p class="slide-description" data-translate="hero2Desc">Professional team available 24/7 to provide technical support and assistance for all your IT needs</p>
-                        <button class="btn-primary" onclick="window.location.href='#services'" data-translate="hero2Btn">Our Services</button>
+                        <h2 class="slide-title">
+                            <span data-translate="hero2Title1">دعم </span>
+                            <span class="highlight" data-translate="hero2Title2">بيرد فعلًا.</span>
+                        </h2>
+                        <p class="slide-description" data-translate="hero2Desc">دعم على مدار الساعة، ومسؤول واحد بالاسم لكل عميل، ووقت رد متفق عليه. ساعات المكتب: الأحد للخميس، 9 صباحًا لـ6 مساءً بتوقيت القاهرة.</p>
+                        <button class="btn-primary" onclick="window.location.href='#services'" data-translate="hero2Btn">الخدمات</button>
                     </div>
                 </div>
             </div>
         </div>
 
         <!-- Slide 3 -->
-        <div class="slide">
-            <img src="https://images.unsplash.com/photo-1563986768494-4dee2763ff3f?w=1920&h=1080&fit=crop" alt="Security Solutions" class="slide-image">
+        <div class="slide s3">
             <div class="slide-overlay"></div>
             <div class="slide-content">
                 <div class="slide-inner">
                     <div class="slide-text">
-                        <h1 class="slide-title">
-                            <span data-translate="hero3Title1">Comprehensive </span>
-                            <span class="highlight" data-translate="hero3Title2">Security</span>
-                        </h1>
-                        <p class="slide-description" data-translate="hero3Desc">Advanced security solutions to protect your data and systems from cyber threats</p>
-                        <button class="btn-primary" onclick="window.location.href='#projects'" data-translate="hero3Btn">Our Projects</button>
+                        <h2 class="slide-title">
+                            <span data-translate="hero3Title1">باك أب </span>
+                            <span class="highlight" data-translate="hero3Title2">جربت ترجّع منه.</span>
+                        </h2>
+                        <p class="slide-description" data-translate="hero3Desc">بنختبر الاسترجاع في مواعيد معروفة، وكل تغيير بيتسجل. الباك أب اللي ما اتجربش استرجاعه مش باك أب.</p>
+                        <button class="btn-primary" onclick="window.location.href='#projects'" data-translate="hero3Btn">أول شهر معانا</button>
                     </div>
                 </div>
             </div>
@@ -899,28 +979,36 @@
     <section id="about" class="about-section">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title" data-translate="aboutTitle">About Us</h2>
+                <h2 class="section-title" data-translate="aboutTitle">مين إحنا</h2>
                 <div class="section-divider"></div>
-                <p class="section-subtitle" data-translate="aboutSubtitle">IT Core is a leading company in providing comprehensive IT solutions with over 10 years of experience in the field</p>
+                <p class="section-subtitle" data-translate="aboutSubtitle">+3 سنين وإحنا بنشغّل بنية تحتية لعيادات ومكاتب ومدارس ومصانع في القاهرة. شركات لحد 300 مستخدم، ودعم على مدار الساعة.</p>
             </div>
 
             <div class="about-grid">
                 <div>
-                    <h3 class="about-subtitle" data-translate="visionTitle">Our Vision</h3>
-                    <p class="about-description" data-translate="visionText">To be the leading provider of innovative IT solutions that empower businesses to achieve their digital transformation goals securely and efficiently.</p>
+                    <h3 class="about-subtitle" data-translate="visionTitle">اللي بنضمنه</h3>
+                    <p class="about-description" data-translate="visionText">رقم واحد ومسؤول واحد بالاسم لكل عميل. كل تغيير مكتوب، ومينفعش يترجع من غير سجل. والباك أب بيتجرب، مش بيتصدّق.</p>
 
-                    <h3 class="about-subtitle" data-translate="missionTitle">Our Mission</h3>
-                    <p class="about-description" data-translate="missionText">We are committed to delivering exceptional IT services and solutions that help our clients optimize their operations, enhance security, and drive business growth through technology.</p>
+                    <h3 class="about-subtitle" data-translate="missionTitle">بنشتغل إزاي</h3>
+                    <p class="about-description" data-translate="missionText">بنبدأ بمراجعة، بعدها توثيق، وبعدها إصلاح بالترتيب. مفيش تغيير من غير سبب مكتوب، ومفيش عطل من غير مسؤول.</p>
                 </div>
 
                 <div class="stats-grid">
                     <div class="stat-card">
-                        <div class="stat-number">24/7</div>
-                        <div class="stat-label" data-translate="stat3">Support Available</div>
+                        <div class="stat-number">3+</div>
+                        <div class="stat-label" data-translate="stat1">سنين خبرة</div>
                     </div>
                     <div class="stat-card">
-                        <div class="stat-number">99.9%</div>
-                        <div class="stat-label" data-translate="stat4">Uptime Guarantee</div>
+                        <div class="stat-number">300</div>
+                        <div class="stat-label" data-translate="stat2">مستخدم كحد أقصى</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">24/7</div>
+                        <div class="stat-label" data-translate="stat3">دعم على مدار الساعة</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">1</div>
+                        <div class="stat-label" data-translate="stat4">مسؤول بالاسم لكل عميل</div>
                     </div>
                 </div>
             </div>
@@ -931,9 +1019,9 @@
     <section id="services" class="services-section">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title" data-translate="servicesTitle">Our Services</h2>
+                <h2 class="section-title" data-translate="servicesTitle">الخدمات</h2>
                 <div class="section-divider"></div>
-                <p class="section-subtitle" data-translate="servicesSubtitle">We offer comprehensive IT solutions to meet all your technology needs</p>
+                <p class="section-subtitle" data-translate="servicesSubtitle">تمان خدمات. اللي بنعمله كل يوم، مش لستة كل حاجة نقدر نعملها.</p>
             </div>
 
             <div class="services-grid">
@@ -941,122 +1029,67 @@
                     <div class="service-icon">
                         <i class="fas fa-headset"></i>
                     </div>
-                    <h3 class="service-title" data-translate="service1Title">IT Support & System Administration</h3>
-                    <p class="service-description" data-translate="service1Desc">Comprehensive IT support and system management to ensure business continuity.</p>
+                    <h3 class="service-title" data-translate="service1Title">دعم فني وإدارة أنظمة</h3>
+                    <p class="service-description" data-translate="service1Desc">تذاكر، حسابات مستخدمين، تجهيز أجهزة، وفحوصات دورية بتوقف المشاكل قبل ما تبقى أعطال.</p>
                 </div>
 
                 <div class="service-card">
                     <div class="service-icon">
                         <i class="fas fa-network-wired"></i>
                     </div>
-                    <h3 class="service-title" data-translate="service2Title">Network & Firewall Management</h3>
-                    <p class="service-description" data-translate="service2Desc">Design, implementation, and management of secure and scalable networks.</p>
-                </div>
-
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-cloud"></i>
-                    </div>
-                    <h3 class="service-title" data-translate="service3Title">Cloud Solutions</h3>
-                    <p class="service-description" data-translate="service3Desc">Cloud hosting and migration services (Microsoft Azure, AWS, Google Cloud).</p>
-                </div>
-
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-video"></i>
-                    </div>
-                    <h3 class="service-title" data-translate="service4Title">CCTV & Access Control</h3>
-                    <p class="service-description" data-translate="service4Desc">Surveillance cameras, attendance systems, and access control solutions.</p>
-                </div>
-
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-globe"></i>
-                    </div>
-                    <h3 class="service-title" data-translate="service5Title">Website Development & Hosting</h3>
-                    <p class="service-description" data-translate="service5Desc">Professional website design, secure hosting, and corporate email services.</p>
-                </div>
-
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-database"></i>
-                    </div>
-                    <h3 class="service-title" data-translate="service6Title">Backup & Disaster Recovery</h3>
-                    <p class="service-description" data-translate="service6Desc">Data protection and recovery solutions to ensure business resilience.</p>
-                </div>
-
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-chart-line"></i>
-                    </div>
-                    <h3 class="service-title" data-translate="service7Title">IT Consulting & Technical Solutions</h3>
-                    <p class="service-description" data-translate="service7Desc">Tailored IT consulting and innovative technology solutions.</p>
-                </div>
-
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-shield-alt"></i>
-                    </div>
-                    <h3 class="service-title" data-translate="service8Title">Cybersecurity Solutions</h3>
-                    <p class="service-description" data-translate="service8Desc">Advanced protection: endpoint security, penetration testing, and web filtering.</p>
-                </div>
-
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-server"></i>
-                    </div>
-                    <h3 class="service-title" data-translate="service9Title">Virtualization Solutions (VMware & Hyper-V)</h3>
-                    <p class="service-description" data-translate="service9Desc">Server consolidation and management to enhance performance and reduce costs.</p>
+                    <h3 class="service-title" data-translate="service2Title">شبكات وجدار حماية</h3>
+                    <p class="service-description" data-translate="service2Desc">تصميم وتنفيذ وإدارة شبكات FortiGate وVLAN وWi-Fi، والقواعد مكتوبة قبل ما تتغير.</p>
                 </div>
 
                 <div class="service-card">
                     <div class="service-icon">
                         <i class="fas fa-envelope"></i>
                     </div>
-                    <h3 class="service-title" data-translate="service10Title">Email & Collaboration Solutions</h3>
-                    <p class="service-description" data-translate="service10Desc">Microsoft 365, Google Workspace, and other collaboration tools.</p>
+                    <h3 class="service-title" data-translate="service3Title">Microsoft 365</h3>
+                    <p class="service-description" data-translate="service3Desc">إعداد المستأجر وExchange Online وTeams والتراخيص، وسياسات دخول تمنع التصيّد.</p>
                 </div>
 
                 <div class="service-card">
                     <div class="service-icon">
                         <i class="fas fa-laptop"></i>
                     </div>
-                    <h3 class="service-title" data-translate="service11Title">IT Hardware Supply</h3>
-                    <p class="service-description" data-translate="service11Desc">Supplying servers, switches, laptops, and access points.</p>
+                    <h3 class="service-title" data-translate="service4Title">إدارة الأجهزة بـIntune</h3>
+                    <p class="service-description" data-translate="service4Desc">لابتوبات وموبايلات مسجّلة ومتوافقة، توزيع تطبيقات، ومسح عن بعد للجهاز اللي بيتسيب.</p>
                 </div>
 
                 <div class="service-card">
                     <div class="service-icon">
-                        <i class="fas fa-wifi"></i>
+                        <i class="fas fa-server"></i>
                     </div>
-                    <h3 class="service-title" data-translate="service12Title">Enterprise Wi-Fi Solutions</h3>
-                    <p class="service-description" data-translate="service12Desc">Designing and deploying enterprise-grade wireless networks.</p>
+                    <h3 class="service-title" data-translate="service5Title">سيرفرات وvirtualization</h3>
+                    <p class="service-description" data-translate="service5Desc">Windows Server وActive Directory وHyper-V أو VMware: سيرفرات جديدة، ترحيل، وتنظيف بيئات محدش وثّقها.</p>
                 </div>
 
                 <div class="service-card">
                     <div class="service-icon">
-                        <i class="fas fa-building"></i>
+                        <i class="fas fa-rotate-left"></i>
                     </div>
-                    <h3 class="service-title" data-translate="service13Title">Data Center Solutions</h3>
-                    <p class="service-description" data-translate="service13Desc">Building and managing complete data center infrastructure.</p>
+                    <h3 class="service-title" data-translate="service6Title">باك أب واسترجاع</h3>
+                    <p class="service-description" data-translate="service6Desc">Veeam مع اختبار استرجاع. نجاح العملية مش الهدف، الهدف إن الملف يرجع والجهاز يقوم.</p>
                 </div>
 
                 <div class="service-card">
                     <div class="service-icon">
-                        <i class="fas fa-graduation-cap"></i>
+                        <i class="fas fa-shield-halved"></i>
                     </div>
-                    <h3 class="service-title" data-translate="service14Title">IT Training & Awareness</h3>
-                    <p class="service-description" data-translate="service14Desc">Employee training on IT systems and cybersecurity awareness programs.</p>
+                    <h3 class="service-title" data-translate="service7Title">أمن سيبراني</h3>
+                    <p class="service-description" data-translate="service7Desc">حماية الأجهزة، تصفية الإيميل، صلاحيات مكتوبة، وتوعية الموظفين باللي بيوصلهم.</p>
                 </div>
 
                 <div class="service-card">
                     <div class="service-icon">
-                        <i class="fas fa-key"></i>
+                        <i class="fas fa-video"></i>
                     </div>
-                    <h3 class="service-title" data-translate="service15Title">Software licenses at affordable pricing</h3>
-                    <p class="service-description" data-translate="service15Desc">Software licenses at affordable pricing.</p>
+                    <h3 class="service-title" data-translate="service8Title">كاميرات وتحكم في الدخول</h3>
+                    <p class="service-description" data-translate="service8Desc">تركيب وإدارة كاميرات المراقبة وأنظمة الحضور والتحكم في الدخول.</p>
                 </div>
             </div>
+            <p class="services-note" data-translate="servicesNote">كمان بنوفّر توريد الأجهزة والتراخيص.</p>
         </div>
     </section>
 
@@ -1064,72 +1097,65 @@
     <section id="projects" class="projects-section">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title" data-translate="projectsTitle">Our Projects</h2>
+                <h2 class="section-title" data-translate="projectsTitle">أول شهر معانا</h2>
                 <div class="section-divider"></div>
-                <p class="section-subtitle" data-translate="projectsSubtitle">Explore some of our successful IT implementations and solutions</p>
+                <p class="section-subtitle" data-translate="projectsSubtitle">مش بنكتب أسماء عملاء. ده اللي بيحصل في أول شهر مع أي شركة جديدة.</p>
             </div>
 
             <div class="projects-grid">
                 <div class="project-card">
-                    <div class="project-image">
-                        <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=600&h=400&fit=crop" alt="Hospital IT Infrastructure">
-                    </div>
+                    <div class="project-icon"><i class="fas fa-clipboard-list"></i></div>
                     <div class="project-content">
-                        <h3 class="project-title" data-translate="project1Title">Hospital IT Infrastructure</h3>
-                        <p class="project-description" data-translate="project1Desc">Complete IT infrastructure setup for a 200-bed hospital including network design, security systems, and medical equipment integration.</p>
+                        <h3 class="project-title" data-translate="project1Title">بنقرا اللي موجود</h3>
+                        <p class="project-description" data-translate="project1Desc">جرد للسيرفرات والشبكة والحسابات، ومقارنته باللي الشركة فاكرة إنه عندها.</p>
                         <div class="project-tags">
-                            <span class="project-tag" data-translate="project1Tag1">Network Setup</span>
-                            <span class="project-tag" data-translate="project1Tag2">Security</span>
-                            <span class="project-tag" data-translate="project1Tag3">Medical Systems</span>
+                            <span class="project-tag" data-translate="project1Tag1">جرد</span>
+                            <span class="project-tag" data-translate="project1Tag2">حسابات</span>
+                            <span class="project-tag" data-translate="project1Tag3">أجهزة</span>
                         </div>
                     </div>
                 </div>
 
                 <div class="project-card">
-                    <div class="project-image">
-                        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&h=400&fit=crop" alt="Corporate Office Network">
-                    </div>
+                    <div class="project-icon"><i class="fas fa-shield-halved"></i></div>
                     <div class="project-content">
-                        <h3 class="project-title" data-translate="project2Title">Corporate Office Network</h3>
-                        <p class="project-description" data-translate="project2Desc">Enterprise-grade network infrastructure for a multinational company with 500+ employees, including cloud integration and security protocols.</p>
+                        <h3 class="project-title" data-translate="project2Title">بنأمّن</h3>
+                        <p class="project-description" data-translate="project2Desc">صلاحيات الأدمن، حسابات الناس اللي مشيت، قواعد الجدار، والتحديثات المعلّقة.</p>
                         <div class="project-tags">
-                            <span class="project-tag" data-translate="project2Tag1">Enterprise Network</span>
-                            <span class="project-tag" data-translate="project2Tag2">Cloud Integration</span>
-                            <span class="project-tag" data-translate="project2Tag3">Enterprise Security</span>
+                            <span class="project-tag" data-translate="project2Tag1">صلاحيات</span>
+                            <span class="project-tag" data-translate="project2Tag2">جدار حماية</span>
+                            <span class="project-tag" data-translate="project2Tag3">تحديثات</span>
                         </div>
                     </div>
                 </div>
 
                 <div class="project-card">
-                    <div class="project-image">
-                        <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=600&h=400&fit=crop" alt="Educational Institution">
-                    </div>
+                    <div class="project-icon"><i class="fas fa-rotate-left"></i></div>
                     <div class="project-content">
-                        <h3 class="project-title" data-translate="project3Title">Educational Institution Setup</h3>
-                        <p class="project-description" data-translate="project3Desc">Comprehensive IT solution for a university including campus-wide network, e-learning platform, and student management systems.</p>
+                        <h3 class="project-title" data-translate="project3Title">بنجرّب استرجاع</h3>
+                        <p class="project-description" data-translate="project3Desc">ملف واحد بيترجع فعلًا، مش تقرير نجاح من برنامج الباك أب.</p>
                         <div class="project-tags">
-                            <span class="project-tag" data-translate="project3Tag1">Campus Network</span>
-                            <span class="project-tag" data-translate="project3Tag2">E-Learning</span>
-                            <span class="project-tag" data-translate="project3Tag3">Management Systems</span>
+                            <span class="project-tag" data-translate="project3Tag1">باك أب</span>
+                            <span class="project-tag" data-translate="project3Tag2">استرجاع</span>
+                            <span class="project-tag" data-translate="project3Tag3">Veeam</span>
                         </div>
                     </div>
                 </div>
 
                 <div class="project-card">
-                    <div class="project-image">
-                        <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=600&h=400&fit=crop" alt="Manufacturing Plant Security">
-                    </div>
+                    <div class="project-icon"><i class="fas fa-file-lines"></i></div>
                     <div class="project-content">
-                        <h3 class="project-title" data-translate="project4Title">Manufacturing Plant Security</h3>
-                        <p class="project-description" data-translate="project4Desc">Advanced security and monitoring systems for a large manufacturing facility including CCTV, access control, and network security.</p>
+                        <h3 class="project-title" data-translate="project4Title">بنوثّق ونسلّم</h3>
+                        <p class="project-description" data-translate="project4Desc">مين بيتصل بمين وإمتى، وكل تغيير مكتوب ومينفعش يترجع من غير سجل.</p>
                         <div class="project-tags">
-                            <span class="project-tag" data-translate="project4Tag1">CCTV Systems</span>
-                            <span class="project-tag" data-translate="project4Tag2">Access Control</span>
-                            <span class="project-tag" data-translate="project4Tag3">Industrial Security</span>
+                            <span class="project-tag" data-translate="project4Tag1">توثيق</span>
+                            <span class="project-tag" data-translate="project4Tag2">مسؤولية</span>
+                            <span class="project-tag" data-translate="project4Tag3">تسليم</span>
                         </div>
                     </div>
                 </div>
             </div>
+            <p class="projects-note" data-translate="projectsNote">بنشتغل مع عيادات، مكاتب، مدارس، ومصانع في القاهرة.</p>
         </div>
     </section>
 
@@ -1137,15 +1163,15 @@
     <section id="contact" class="contact-section">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title" data-translate="contactTitle">Contact Us</h2>
+                <h2 class="section-title" data-translate="contactTitle">كلمنا</h2>
                 <div class="section-divider"></div>
-                <p class="section-subtitle" data-translate="contactSubtitle">Get in touch with us for all your IT needs. We're here to help you succeed.</p>
+                <p class="section-subtitle" data-translate="contactSubtitle">ابعتلنا وصف المشكلة على واتساب، وهنرد في نفس يوم العمل. لو عطل بيوقف شغل، اتصل.</p>
             </div>
 
             <div class="contact-grid">
                 <div class="contact-info">
-                    <h3 data-translate="contactInfoTitle">Get In Touch</h3>
-                    <p data-translate="contactInfoDesc">Ready to transform your IT infrastructure? Contact us today for a free consultation and discover how we can help your business thrive.</p>
+                    <h3 data-translate="contactInfoTitle">تواصل معانا</h3>
+                    <p data-translate="contactInfoDesc">مش لازم تعرف اسم المشكلة. ابعت اللي بيحصل وعدد المستخدمين، وإحنا نسأل الباقي.</p>
 
                     <div class="contact-items">
                         <div class="contact-item">
@@ -1153,8 +1179,8 @@
                                 <i class="fas fa-map-marker-alt"></i>
                             </div>
                             <div class="contact-details">
-                                <h4 data-translate="contactLocation">Our Location</h4>
-                                <p data-translate="contactLocationText">Nasr City, Cairo, Egypt</p>
+                                <h4 data-translate="contactLocation">العنوان</h4>
+                                <p data-translate="contactLocationText">مدينة نصر، القاهرة</p>
                             </div>
                         </div>
 
@@ -1163,7 +1189,7 @@
                                 <i class="fas fa-phone"></i>
                             </div>
                             <div class="contact-details">
-                                <h4 data-translate="contactPhone">Phone Numbers</h4>
+                                <h4 data-translate="contactPhone">التليفون</h4>
                                 <p><a href="https://wa.me/201095363315" target="_blank" style="color: rgba(255, 255, 255, 0.7); text-decoration: none; transition: color 0.2s;">+20 109 536 3315</a></p>
                             </div>
                         </div>
@@ -1173,7 +1199,7 @@
                                 <i class="fas fa-envelope"></i>
                             </div>
                             <div class="contact-details">
-                                <h4 data-translate="contactEmail">Email Address</h4>
+                                <h4 data-translate="contactEmail">الإيميل</h4>
                                 <p><a href="mailto:Info@itcore-eg.com" style="color: rgba(255, 255, 255, 0.7); text-decoration: none; transition: color 0.2s;">Info@itcore-eg.com</a></p>
                             </div>
                         </div>
@@ -1183,8 +1209,8 @@
                                 <i class="fas fa-clock"></i>
                             </div>
                             <div class="contact-details">
-                                <h4 data-translate="contactHours">Working Hours</h4>
-                                <p data-translate="contactHoursText">24/7 Support Available</p>
+                                <h4 data-translate="contactHours">ساعات العمل</h4>
+                                <p data-translate="contactHoursText">دعم على مدار الساعة. ساعات المكتب: الأحد للخميس، 9 صباحًا لـ6 مساءً بتوقيت القاهرة.</p>
                             </div>
                         </div>
                     </div>
@@ -1195,21 +1221,21 @@
                         <a href="https://www.facebook.com/people/IT-Core/61577376717146/" target="_blank" style="text-decoration: none;">
                             <button style="width: 100%; background: linear-gradient(135deg, #1877f2 0%, #0d5dbf 100%); color: white; border: none; padding: 1.25rem 2rem; font-size: 1.2rem; font-weight: 700; border-radius: 15px; cursor: pointer; transition: all 0.3s ease; display: flex; align-items: center; justify-content: center; gap: 1rem; box-shadow: 0 10px 30px rgba(24, 119, 242, 0.3);" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 15px 40px rgba(24, 119, 242, 0.5)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 10px 30px rgba(24, 119, 242, 0.3)';">
                                 <i class="fab fa-facebook" style="font-size: 1.8rem;"></i>
-                                <span data-translate="contactFacebook">Message us on Facebook</span>
+                                <span data-translate="contactFacebook">ابعتلنا على فيسبوك</span>
                             </button>
                         </a>
 
                         <a href="https://wa.me/201095363315" target="_blank" style="text-decoration: none;">
                             <button style="width: 100%; background: linear-gradient(135deg, #25d366 0%, #1da851 100%); color: white; border: none; padding: 1.25rem 2rem; font-size: 1.2rem; font-weight: 700; border-radius: 15px; cursor: pointer; transition: all 0.3s ease; display: flex; align-items: center; justify-content: center; gap: 1rem; box-shadow: 0 10px 30px rgba(37, 211, 102, 0.3);" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 15px 40px rgba(37, 211, 102, 0.5)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 10px 30px rgba(37, 211, 102, 0.3)';">
                                 <i class="fab fa-whatsapp" style="font-size: 1.8rem;"></i>
-                                <span data-translate="contactWhatsapp">Chat on WhatsApp</span>
+                                <span data-translate="contactWhatsapp">كلمنا على واتساب</span>
                             </button>
                         </a>
 
                         <a href="tel:+201095363315" style="text-decoration: none;">
-                            <button style="width: 100%; background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%); color: white; border: none; padding: 1.25rem 2rem; font-size: 1.2rem; font-weight: 700; border-radius: 15px; cursor: pointer; transition: all 0.3s ease; display: flex; align-items: center; justify-content: center; gap: 1rem; box-shadow: 0 10px 30px rgba(197, 18, 18, 0.3);" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 15px 40px rgba(197, 18, 18, 0.5)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 10px 30px rgba(197, 18, 18, 0.3)';">
+                            <button style="width: 100%; background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%); color: white; border: none; padding: 1.25rem 2rem; font-size: 1.2rem; font-weight: 700; border-radius: 15px; cursor: pointer; transition: all 0.3s ease; display: flex; align-items: center; justify-content: center; gap: 1rem; box-shadow: 0 10px 30px rgba(31, 211, 192, 0.3);" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 15px 40px rgba(31, 211, 192, 0.5)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 10px 30px rgba(31, 211, 192, 0.3)';">
                                 <i class="fas fa-phone-alt" style="font-size: 1.8rem;"></i>
-                                <span data-translate="contactCall">Call Us Now</span>
+                                <span data-translate="contactCall">اتصل بينا</span>
                             </button>
                         </a>
                     </div>
@@ -1224,7 +1250,7 @@
             <div class="footer-grid">
                 <div class="footer-section">
                     <h3><span style="color: var(--primary);">IT CORE</span></h3>
-                    <p data-translate="footerDesc">Your trusted partner for professional IT solutions. We help businesses secure and optimize their technology infrastructure.</p>
+                    <p data-translate="footerDesc">بنية تحتية ودعم فني لشركات لحد 300 مستخدم في القاهرة: سيرفرات، شبكات، Microsoft 365، وباك أب متجرب.</p>
                     <div class="footer-social">
                         <a href="https://www.facebook.com/people/IT-Core/61577376717146/" target="_blank">
                             <i class="fab fa-facebook"></i>
@@ -1236,39 +1262,35 @@
                 </div>
 
                 <div class="footer-section">
-                    <h3 data-translate="footerServices">Our Services</h3>
+                    <h3 data-translate="footerServices">الخدمات</h3>
                     <ul class="footer-links">
-                        <li><a href="#services" data-translate="footerService1">IT Support</a></li>
-                        <li><a href="#services" data-translate="footerService2">Network Management</a></li>
-                        <li><a href="#services" data-translate="footerService3">Cloud Solutions</a></li>
-                        <li><a href="#services" data-translate="footerService4">Cybersecurity</a></li>
+                        <li><a href="#services" data-translate="footerService1">دعم فني</a></li>
+                        <li><a href="#services" data-translate="footerService2">شبكات</a></li>
+                        <li><a href="#services" data-translate="footerService3">Microsoft 365</a></li>
+                        <li><a href="#services" data-translate="footerService4">باك أب</a></li>
                     </ul>
                 </div>
 
                 <div class="footer-section">
-                    <h3 data-translate="footerLinks">Quick Links</h3>
+                    <h3 data-translate="footerLinks">لينكات</h3>
                     <ul class="footer-links">
-                        <li><a href="#home" data-translate="navHome">Home</a></li>
-                        <li><a href="#about" data-translate="navAbout">About Us</a></li>
-                        <li><a href="#projects" data-translate="navProjects">Projects</a></li>
-                        <li><a href="#contact" data-translate="navContact">Contact</a></li>
+                        <li><a href="#home" data-translate="navHome">الرئيسية</a></li>
+                        <li><a href="#about" data-translate="navAbout">مين إحنا</a></li>
+                        <li><a href="#projects" data-translate="navProjects">أول شهر معانا</a></li>
+                        <li><a href="#contact" data-translate="navContact">كلمنا</a></li>
                     </ul>
                 </div>
 
                 <div class="footer-section">
-                    <h3 data-translate="footerContact">Contact Info</h3>
+                    <h3 data-translate="footerContact">التواصل</h3>
                     <p><a href="https://wa.me/201095363315" target="_blank" style="color: rgba(255, 255, 255, 0.7); text-decoration: none; transition: color 0.2s;">+20 109 536 3315</a></p>
                     <p><a href="mailto:Info@itcore-eg.com" style="color: rgba(255, 255, 255, 0.7); text-decoration: none; transition: color 0.2s;">Info@itcore-eg.com</a></p>
-                    <p data-translate="contactLocationText">Nasr City, Cairo, Egypt</p>
+                    <p data-translate="contactLocationText">مدينة نصر، القاهرة</p>
                 </div>
             </div>
 
             <div class="footer-bottom">
-                <p data-translate="footerCopyright">© 2023 IT Core. All rights reserved. | Professional IT Solutions & Services</p>
-                <div style="display: flex; gap: 1.5rem;">
-                    <a href="#" style="color: rgba(255, 255, 255, 0.6); text-decoration: none; font-size: 0.875rem;" data-translate="footerPrivacy">Privacy Policy</a>
-                    <a href="#" style="color: rgba(255, 255, 255, 0.6); text-decoration: none; font-size: 0.875rem;" data-translate="footerTerms">Terms & Conditions</a>
-                </div>
+                <p data-translate="footerCopyright">© 2026 IT CORE. جميع الحقوق محفوظة.</p>
             </div>
         </div>
     </footer>
@@ -1311,316 +1333,221 @@
             navMenu.style.display = navMenu.style.display === 'flex' ? 'none' : 'flex';
         }
 
-        // Language toggle
-        let currentLang = 'en';
-        function toggleLanguage() {
-            currentLang = currentLang === 'en' ? 'ar' : 'en';
-            document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
-            document.documentElement.lang = currentLang;
-            document.getElementById('langText').textContent = currentLang === 'en' ? 'عربي' : 'English';
-            
-            // Update all translatable elements
+        // Language: Arabic is the default, English is the toggle
+        let currentLang = 'ar';
+        function applyLang(lang) {
+            currentLang = lang;
+            document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+            document.documentElement.lang = lang;
+            const label = document.getElementById('langText');
+            if (label) label.textContent = lang === 'ar' ? 'English' : 'عربي';
             document.querySelectorAll('[data-translate]').forEach(element => {
                 const key = element.getAttribute('data-translate');
-                if (translations[currentLang] && translations[currentLang][key]) {
+                if (translations[lang] && translations[lang][key]) {
                     if (element.tagName === 'INPUT' || element.tagName === 'TEXTAREA') {
-                        element.placeholder = translations[currentLang][key];
+                        element.placeholder = translations[lang][key];
                     } else {
-                        element.textContent = translations[currentLang][key];
+                        element.textContent = translations[lang][key];
                     }
                 }
             });
         }
+        function toggleLanguage() { applyLang(currentLang === 'ar' ? 'en' : 'ar'); }
+        document.addEventListener('DOMContentLoaded', () => applyLang('ar'));
 
         // Translation data
         const translations = {
             en: {
-                logoName: 'IT CORE',
-                logoSubtitle: 'Professional IT Solutions',
-                navHome: 'Home',
-                navAbout: 'About Us',
-                navServices: 'Services',
-                navProjects: 'Projects',
-                navContact: 'Contact',
-                
-                hero1Title1: 'Welcome to ',
-                hero1Title2: 'IT Core',
-                hero1Desc: 'We deliver professional IT solutions to help businesses and medical centers secure and operate their systems with high efficiency',
-                hero1Btn: 'Contact Us Now',
-                
-                hero2Title1: 'Fast Technical ',
-                hero2Title2: 'Support',
-                hero2Desc: 'Professional team available 24/7 to provide technical support and assistance for all your IT needs',
-                hero2Btn: 'Our Services',
-                
-                hero3Title1: 'Comprehensive ',
-                hero3Title2: 'Security',
-                hero3Desc: 'Advanced security solutions to protect your data and systems from cyber threats',
-                hero3Btn: 'Our Projects',
-                
-                aboutTitle: 'About Us',
-                aboutSubtitle: 'IT Core is a leading company in providing comprehensive IT solutions with over 10 years of experience in the field',
-                visionTitle: 'Our Vision',
-                visionText: 'To be the leading provider of innovative IT solutions that enable businesses to achieve their digital transformation goals securely and efficiently.',
-                missionTitle: 'Our Mission',
-                missionText: 'We are committed to delivering exceptional IT services and solutions that help our clients improve their operations, enhance security, and drive business growth through technology.',
-                
-                stat3: 'Support Available',
-                stat4: 'Uptime Guarantee',
-                
-                servicesTitle: 'Our Services',
-                servicesSubtitle: 'We offer comprehensive IT solutions to meet all your technology needs',
-                
-                service1Title: 'IT Support & System Administration',
-                service1Desc: 'Comprehensive IT support and system management to ensure business continuity.',
-                
-                service2Title: 'Network & Firewall Management',
-                service2Desc: 'Design, implementation, and management of secure and scalable networks.',
-                
-                service3Title: 'Cloud Solutions',
-                service3Desc: 'Cloud hosting and migration services (Microsoft Azure, AWS, Google Cloud).',
-                
-                service4Title: 'CCTV & Access Control',
-                service4Desc: 'Surveillance cameras, attendance systems, and access control solutions.',
-                
-                service5Title: 'Website Development & Hosting',
-                service5Desc: 'Professional website design, secure hosting, and corporate email services.',
-                
-                service6Title: 'Backup & Disaster Recovery',
-                service6Desc: 'Data protection and recovery solutions to ensure business resilience.',
-                
-                service7Title: 'IT Consulting & Technical Solutions',
-                service7Desc: 'Tailored IT consulting and innovative technology solutions.',
-                
-                service8Title: 'Cybersecurity Solutions',
-                service8Desc: 'Advanced protection: endpoint security, penetration testing, and web filtering.',
-                
-                service9Title: 'Virtualization Solutions (VMware & Hyper-V)',
-                service9Desc: 'Server consolidation and management to enhance performance and reduce costs.',
-                
-                service10Title: 'Email & Collaboration Solutions',
-                service10Desc: 'Microsoft 365, Google Workspace, and other collaboration tools.',
-                
-                service11Title: 'IT Hardware Supply',
-                service11Desc: 'Supplying servers, switches, laptops, and access points.',
-                
-                service12Title: 'Enterprise Wi-Fi Solutions',
-                service12Desc: 'Designing and deploying enterprise-grade wireless networks.',
-                
-                service13Title: 'Data Center Solutions',
-                service13Desc: 'Building and managing complete data center infrastructure.',
-                
-                service14Title: 'IT Training & Awareness',
-                service14Desc: 'Employee training on IT systems and cybersecurity awareness programs.',
-                
-                service15Title: 'Software licenses at affordable pricing',
-                service15Desc: 'Software licenses at affordable pricing.',
-                
-                projectsTitle: 'Our Projects',
-                projectsSubtitle: 'Explore some of our successful IT implementations and solutions',
-                
-                project1Title: 'Hospital IT Infrastructure',
-                project1Desc: 'Complete IT infrastructure setup for a 200-bed hospital including network design, security systems, and medical equipment integration.',
-                project1Tag1: 'Network Setup',
-                project1Tag2: 'Security',
-                project1Tag3: 'Medical Systems',
-                
-                project2Title: 'Corporate Office Network',
-                project2Desc: 'Enterprise-grade network infrastructure for a multinational company with 500+ employees, including cloud integration and security protocols.',
-                project2Tag1: 'Enterprise Network',
-                project2Tag2: 'Cloud Integration',
-                project2Tag3: 'Enterprise Security',
-                
-                project3Title: 'Educational Institution Setup',
-                project3Desc: 'Comprehensive IT solution for a university including campus-wide network, e-learning platform, and student management systems.',
-                project3Tag1: 'Campus Network',
-                project3Tag2: 'E-Learning',
-                project3Tag3: 'Management Systems',
-                
-                project4Title: 'Manufacturing Plant Security',
-                project4Desc: 'Advanced security and monitoring systems for a large manufacturing facility including CCTV, access control, and network security.',
-                project4Tag1: 'CCTV Systems',
-                project4Tag2: 'Access Control',
-                project4Tag3: 'Industrial Security',
-                
-                contactTitle: 'Contact Us',
-                contactSubtitle: 'Get in touch with us for all your IT needs. We\'re here to help you succeed.',
-                contactInfoTitle: 'Get In Touch',
-                contactInfoDesc: 'Ready to transform your IT infrastructure? Contact us today for a free consultation and discover how we can help your business thrive.',
-                
-                contactLocation: 'Our Location',
-                contactLocationText: 'Nasr City, Cairo, Egypt',
-                contactPhone: 'Phone Numbers',
-                contactEmail: 'Email Address',
-                contactHours: 'Working Hours',
-                contactHoursText: '24/7 Support Available',
-                
-                formName: 'Full Name *',
-                formNamePlaceholder: 'Enter your full name',
-                formEmail: 'Email Address *',
-                formPhone: 'Phone Number',
-                formService: 'Service Needed',
-                formServiceOption: 'Select a service',
-                formMessage: 'Message *',
-                formMessagePlaceholder: 'Tell us about your requirements...',
-                formSubmit: 'Send Message',
-                
-                footerDesc: 'Your trusted partner for professional IT solutions. We help businesses secure and optimize their technology infrastructure.',
-                footerServices: 'Our Services',
-                footerService1: 'IT Support',
-                footerService2: 'Network Management',
-                footerService3: 'Cloud Solutions',
-                footerService4: 'Cybersecurity',
-                footerLinks: 'Quick Links',
-                footerContact: 'Contact Info',
-                footerCopyright: '© 2023 IT Core. All rights reserved. | Professional IT Solutions & Services',
-                footerTerms: 'Terms & Conditions',
-                
-                alertSuccess: 'Thank you! Your message has been sent successfully. We will contact you soon.'
+                logoName: "IT CORE",
+                logoSubtitle: "Run · Protect · Build",
+                navHome: "Home",
+                navAbout: "About us",
+                navServices: "Services",
+                navProjects: "How we work",
+                navContact: "Contact",
+                hero1Title1: "Infrastructure ",
+                hero1Title2: "that keeps working.",
+                hero1Desc: "Servers, networks, Microsoft 365 and backup for companies of up to 300 users in Cairo. Someone answers when it breaks.",
+                hero1Btn: "Message us on WhatsApp",
+                hero2Title1: "Support ",
+                hero2Title2: "that answers.",
+                hero2Desc: "On call 24/7, one named owner per account, and an agreed response time. Office hours Sunday to Thursday, 9am to 6pm, Cairo time.",
+                hero2Btn: "Our services",
+                hero3Title1: "A backup ",
+                hero3Title2: "you have restored.",
+                hero3Desc: "We test restores on a schedule, and every change leaves a record. A backup that has never been restored is a guess.",
+                hero3Btn: "How we work",
+                aboutTitle: "About us",
+                aboutSubtitle: "3+ years of running infrastructure for clinics, offices, schools and factories in Cairo. Companies of up to 300 users, with support around the clock.",
+                visionTitle: "What we commit to",
+                visionText: "One number and one named owner per account. Every change is written down, and nothing changes without a record. Backups are tested, not trusted.",
+                missionTitle: "How we work",
+                missionText: "We start with a review, then documentation, then fixes in order. No change without a written reason, and no outage without an owner.",
+                stat1: "years of experience",
+                stat2: "users, at most",
+                stat3: "on call, every day",
+                stat4: "named owner per account",
+                servicesTitle: "Services",
+                servicesSubtitle: "Eight services. The work we do every day, not a list of everything possible.",
+                service1Title: "IT support and system administration",
+                service1Desc: "Tickets, user accounts, device setup, and routine checks that stop small problems becoming outages.",
+                service2Title: "Networks and firewall",
+                service2Desc: "FortiGate, VLAN and Wi-Fi designed, configured and documented, with rules written down before they change.",
+                service3Title: "Microsoft 365",
+                service3Desc: "Tenant setup and hygiene for Exchange Online, Teams and licensing, plus sign-in policies that keep phishing out.",
+                service4Title: "Endpoint management with Intune",
+                service4Desc: "Laptops and phones enrolled and compliant, apps deployed, and a remote wipe for devices that leave.",
+                service5Title: "Servers and virtualisation",
+                service5Desc: "Windows Server, Active Directory and Hyper-V or VMware: new servers, migrations, and the cleanup of environments nobody documented.",
+                service6Title: "Backup and recovery",
+                service6Desc: "Veeam with tested restores. A successful job is not the point; the file coming back and the machine booting is.",
+                service7Title: "Cybersecurity",
+                service7Desc: "Endpoint protection, email filtering, written permissions, and staff awareness for what lands in their inbox.",
+                service8Title: "CCTV and access control",
+                service8Desc: "Surveillance cameras, attendance systems and access control, installed and managed.",
+                servicesNote: "We also supply hardware and licences.",
+                projectsTitle: "The first month",
+                projectsSubtitle: "We do not publish client names. Here is what happens in the first month.",
+                project1Title: "We read what is there",
+                project1Desc: "An inventory of servers, network and accounts, compared with what the company believes it has.",
+                project1Tag1: "Inventory",
+                project1Tag2: "Accounts",
+                project1Tag3: "Devices",
+                project2Title: "We secure",
+                project2Desc: "Admin rights, accounts of people who left, firewall rules, and pending updates.",
+                project2Tag1: "Permissions",
+                project2Tag2: "Firewall",
+                project2Tag3: "Updates",
+                project3Title: "We test a restore",
+                project3Desc: "One file actually restored, not a success line from the backup software.",
+                project3Tag1: "Backup",
+                project3Tag2: "Restore",
+                project3Tag3: "Veeam",
+                project4Title: "We document and hand over",
+                project4Desc: "Who calls whom and when, with every change written down and reversible from the record.",
+                project4Tag1: "Documentation",
+                project4Tag2: "Ownership",
+                project4Tag3: "Handover",
+                projectsNote: "We work with clinics, offices, schools and factories in Cairo.",
+                contactTitle: "Contact",
+                contactSubtitle: "Send the problem on WhatsApp and we reply the same working day. If it is stopping work, call.",
+                contactInfoTitle: "Get in touch",
+                contactInfoDesc: "You do not need the technical name for it. Send what happens and how many users you have; we will ask the rest.",
+                contactLocation: "Our location",
+                contactLocationText: "Nasr City, Cairo",
+                contactPhone: "Phone",
+                contactEmail: "Email",
+                contactHours: "Hours",
+                contactHoursText: "On call 24/7. Office hours Sunday to Thursday, 9am to 6pm, Cairo time.",
+                contactFacebook: "Message us on Facebook",
+                contactWhatsapp: "Chat on WhatsApp",
+                contactCall: "Call us",
+                footerDesc: "IT infrastructure and support for companies of up to 300 users in Cairo: servers, networks, Microsoft 365, and tested backups.",
+                footerServices: "Services",
+                footerService1: "IT support",
+                footerService2: "Networks",
+                footerService3: "Microsoft 365",
+                footerService4: "Backup",
+                footerLinks: "Links",
+                footerContact: "Contact",
+                footerCopyright: "© 2026 IT CORE. All rights reserved.",
+                alertSuccess: "Thank you. Your message was sent.",
             },
             ar: {
-                logoName: 'IT CORE',
-                logoSubtitle: 'حلول تقنية احترافية',
-                navHome: 'الرئيسية',
-                navAbout: 'من نحن',
-                navServices: 'الخدمات',
-                navProjects: 'المشاريع',
-                navContact: 'اتصل بنا',
-                
-                hero1Title1: 'مرحباً بكم في ',
-                hero1Title2: 'IT Core',
-                hero1Desc: 'نحن نقدم حلول تقنية احترافية لمساعدة الشركات والمراكز الطبية على تأمين وتشغيل أنظمتها بكفاءة عالية',
-                hero1Btn: 'اتصل بنا الآن',
-                
-                hero2Title1: 'دعم فني ',
-                hero2Title2: 'سريع',
-                hero2Desc: 'فريق محترف متاح 24/7 لتقديم الدعم الفني والمساعدة في جميع احتياجاتك التقنية',
-                hero2Btn: 'خدماتنا',
-                
-                hero3Title1: 'أمن ',
-                hero3Title2: 'شامل',
-                hero3Desc: 'حلول أمنية متقدمة لحماية بياناتك وأنظمتك من التهديدات السيبرانية',
-                hero3Btn: 'مشاريعنا',
-                
-                aboutTitle: 'من نحن',
-                aboutSubtitle: 'IT Core شركة رائدة في تقديم حلول تقنية شاملة مع أكثر من 10 سنوات من الخبرة في المجال',
-                visionTitle: 'رؤيتنا',
-                visionText: 'أن نكون المزود الرائد للحلول التقنية المبتكرة التي تمكن الشركات من تحقيق أهداف التحول الرقمي بأمان وكفاءة.',
-                missionTitle: 'رسالتنا',
-                missionText: 'نحن ملتزمون بتقديم خدمات وحلول تقنية استثنائية تساعد عملائنا على تحسين عملياتهم، وتعزيز الأمن، ودفع نمو الأعمال من خلال التكنولوجيا.',
-                
-                stat1: 'عميل راضٍ',
-                stat2: 'سنوات خبرة',
-                stat3: 'دعم متاح',
-                stat4: 'ضمان الجهوزية',
-                
-                servicesTitle: 'خدماتنا',
-                servicesSubtitle: 'نقدم حلول تقنية شاملة لتلبية جميع احتياجاتك التكنولوجية',
-                
-                service1Title: 'الدعم الفني وإدارة الأنظمة',
-                service1Desc: 'دعم فني شامل وإدارة الأنظمة لضمان استمرارية الأعمال.',
-                
-                service2Title: 'إدارة الشبكات وجدار الحماية',
-                service2Desc: 'تصميم وتنفيذ وإدارة شبكات آمنة وقابلة للتوسع.',
-                
-                service3Title: 'حلول السحابة',
-                service3Desc: 'خدمات الاستضافة السحابية والترحيل (Microsoft Azure, AWS, Google Cloud).',
-                
-                service4Title: 'كاميرات المراقبة والتحكم بالدخول',
-                service4Desc: 'كاميرات المراقبة وأنظمة الحضور وحلول التحكم في الوصول.',
-                
-                service5Title: 'تطوير المواقع والاستضافة',
-                service5Desc: 'تصميم مواقع احترافية، استضافة آمنة، وخدمات البريد الإلكتروني للشركات.',
-                
-                service6Title: 'النسخ الاحتياطي واستعادة البيانات',
-                service6Desc: 'حلول حماية واستعادة البيانات لضمان مرونة الأعمال.',
-                
-                service7Title: 'الاستشارات التقنية والحلول',
-                service7Desc: 'استشارات تقنية مخصصة وحلول تكنولوجية مبتكرة.',
-                
-                service8Title: 'حلول الأمن السيبراني',
-                service8Desc: 'حماية متقدمة: أمن نقاط النهاية، اختبار الاختراق، وتصفية الويب.',
-                
-                service9Title: 'حلول المحاكاة الافتراضية (VMware & Hyper-V)',
-                service9Desc: 'دمج وإدارة الخوادم لتحسين الأداء وتقليل التكاليف.',
-                
-                service10Title: 'حلول البريد الإلكتروني والتعاون',
-                service10Desc: 'Microsoft 365، Google Workspace، وأدوات التعاون الأخرى.',
-                
-                service11Title: 'توريد الأجهزة التقنية',
-                service11Desc: 'توريد الخوادم والمحولات وأجهزة الكمبيوتر المحمولة ونقاط الوصول.',
-                
-                service12Title: 'حلول الواي فاي للمؤسسات',
-                service12Desc: 'تصميم ونشر شبكات لاسلكية على مستوى المؤسسات.',
-                
-                service13Title: 'حلول مراكز البيانات',
-                service13Desc: 'بناء وإدارة البنية التحتية الكاملة لمراكز البيانات.',
-                
-                service14Title: 'التدريب التقني والتوعية',
-                service14Desc: 'تدريب الموظفين على أنظمة تقنية المعلومات وبرامج التوعية بالأمن السيبراني.',
-                
-                service15Title: 'تراخيص برمجيات بأسعار معقولة',
-                service15Desc: 'تراخيص برمجيات بأسعار معقولة.',
-                
-                projectsTitle: 'مشاريعنا',
-                projectsSubtitle: 'استكشف بعض تطبيقاتنا الناجحة وحلولنا التقنية',
-                
-                project1Title: 'البنية التحتية لتقنية المعلومات في المستشفى',
-                project1Desc: 'إعداد كامل للبنية التحتية لتقنية المعلومات لمستشفى بسعة 200 سرير بما في ذلك تصميم الشبكة وأنظمة الأمان ودمج المعدات الطبية',
-                project1Tag1: 'إعداد الشبكة',
-                project1Tag2: 'الأمان',
-                project1Tag3: 'الأنظمة الطبية',
-                
-                project2Title: 'شبكة مكتب الشركات',
-                project2Desc: 'بنية تحتية للشبكة على مستوى المؤسسة لشركة متعددة الجنسيات بها أكثر من 500 موظف، بما في ذلك التكامل السحابي وبروتوكولات الأمان',
-                project2Tag1: 'شبكة المؤسسة',
-                project2Tag2: 'التكامل السحابي',
-                project2Tag3: 'أمن المؤسسة',
-                
-                project3Title: 'إعداد المؤسسة التعليمية',
-                project3Desc: 'حل تقني شامل لجامعة بما في ذلك شبكة على مستوى الحرم الجامعي ومنصة التعلم الإلكتروني وأنظمة إدارة الطلاب',
-                project3Tag1: 'شبكة الحرم الجامعي',
-                project3Tag2: 'التعلم الإلكتروني',
-                project3Tag3: 'أنظمة الإدارة',
-                
-                project4Title: 'أمن مصنع التصنيع',
-                project4Desc: 'أنظمة أمن ومراقبة متقدمة لمنشأة تصنيع كبيرة بما في ذلك CCTV والتحكم في الوصول وأمن الشبكات',
-                project4Tag1: 'أنظمة CCTV',
-                project4Tag2: 'التحكم في الوصول',
-                project4Tag3: 'الأمن الصناعي',
-                
-                contactTitle: 'اتصل بنا',
-                contactSubtitle: 'تواصل معنا لجميع احتياجاتك التقنية. نحن هنا لمساعدتك على النجاح',
-                contactInfoTitle: 'ابدأ معنا',
-                contactInfoDesc: 'هل أنت مستعد لتحويل البنية التحتية لتقنية المعلومات الخاصة بك؟ اتصل بنا اليوم للحصول على استشارة مجانية واكتشف كيف يمكننا مساعدة عملك على الازدهار.',
-                
-                contactLocation: 'موقعنا',
-                contactLocationText: 'مدينة نصر، القاهرة، مصر',
-                contactPhone: 'أرقام الهاتف',
-                contactEmail: 'البريد الإلكتروني',
-                contactHours: 'ساعات العمل',
-                contactHoursText: 'دعم متاح 24/7',
-                
-                formName: 'الاسم الكامل *',
-                formNamePlaceholder: 'أدخل اسمك الكامل',
-                formEmail: 'البريد الإلكتروني *',
-                formPhone: 'رقم الهاتف',
-                formService: 'الخدمة المطلوبة',
-                formServiceOption: 'اختر خدمة',
-                formMessage: 'الرسالة *',
-                formMessagePlaceholder: 'أخبرنا عن متطلباتك...',
-                formSubmit: 'إرسال الرسالة',
-                
-                footerDesc: 'شريكك الموثوق للحلول التقنية الاحترافية. نساعد الشركات على تأمين وتحسين بنيتها التحتية التكنولوجية.',
-                footerServices: 'خدماتنا',
-                footerService1: 'الدعم الفني',
-                footerService2: 'إدارة الشبكات',
-                footerService3: 'الحلول السحابية',
-                footerService4: 'الأمن السيبراني',
-                footerLinks: 'روابط سريعة',
-                footerContact: 'معلومات الاتصال',
-                footerCopyright: '© 2023 IT Core. جميع الحقوق محفوظة. | حلول وخدمات تقنية احترافية',
-                alertSuccess: 'شكراً لك! تم إرسال رسالتك بنجاح. سنتواصل معك قريباً.'
+                logoName: "IT CORE",
+                logoSubtitle: "Run · Protect · Build",
+                navHome: "الرئيسية",
+                navAbout: "مين إحنا",
+                navServices: "الخدمات",
+                navProjects: "أول شهر معانا",
+                navContact: "كلمنا",
+                hero1Title1: "بنية تحتية ",
+                hero1Title2: "بتفضل شغالة.",
+                hero1Desc: "سيرفرات، شبكات، Microsoft 365 وباك أب لشركات لحد 300 مستخدم في القاهرة. وفيه حد بيرد لما تقع.",
+                hero1Btn: "كلمنا على واتساب",
+                hero2Title1: "دعم ",
+                hero2Title2: "بيرد فعلًا.",
+                hero2Desc: "دعم على مدار الساعة، ومسؤول واحد بالاسم لكل عميل، ووقت رد متفق عليه. ساعات المكتب: الأحد للخميس، 9 صباحًا لـ6 مساءً بتوقيت القاهرة.",
+                hero2Btn: "الخدمات",
+                hero3Title1: "باك أب ",
+                hero3Title2: "جربت ترجّع منه.",
+                hero3Desc: "بنختبر الاسترجاع في مواعيد معروفة، وكل تغيير بيتسجل. الباك أب اللي ما اتجربش استرجاعه مش باك أب.",
+                hero3Btn: "أول شهر معانا",
+                aboutTitle: "مين إحنا",
+                aboutSubtitle: "+3 سنين وإحنا بنشغّل بنية تحتية لعيادات ومكاتب ومدارس ومصانع في القاهرة. شركات لحد 300 مستخدم، ودعم على مدار الساعة.",
+                visionTitle: "اللي بنضمنه",
+                visionText: "رقم واحد ومسؤول واحد بالاسم لكل عميل. كل تغيير مكتوب، ومينفعش يترجع من غير سجل. والباك أب بيتجرب، مش بيتصدّق.",
+                missionTitle: "بنشتغل إزاي",
+                missionText: "بنبدأ بمراجعة، بعدها توثيق، وبعدها إصلاح بالترتيب. مفيش تغيير من غير سبب مكتوب، ومفيش عطل من غير مسؤول.",
+                stat1: "سنين خبرة",
+                stat2: "مستخدم كحد أقصى",
+                stat3: "دعم على مدار الساعة",
+                stat4: "مسؤول بالاسم لكل عميل",
+                servicesTitle: "الخدمات",
+                servicesSubtitle: "تمان خدمات. اللي بنعمله كل يوم، مش لستة كل حاجة نقدر نعملها.",
+                service1Title: "دعم فني وإدارة أنظمة",
+                service1Desc: "تذاكر، حسابات مستخدمين، تجهيز أجهزة، وفحوصات دورية بتوقف المشاكل قبل ما تبقى أعطال.",
+                service2Title: "شبكات وجدار حماية",
+                service2Desc: "تصميم وتنفيذ وإدارة شبكات FortiGate وVLAN وWi-Fi، والقواعد مكتوبة قبل ما تتغير.",
+                service3Title: "Microsoft 365",
+                service3Desc: "إعداد المستأجر وExchange Online وTeams والتراخيص، وسياسات دخول تمنع التصيّد.",
+                service4Title: "إدارة الأجهزة بـIntune",
+                service4Desc: "لابتوبات وموبايلات مسجّلة ومتوافقة، توزيع تطبيقات، ومسح عن بعد للجهاز اللي بيتسيب.",
+                service5Title: "سيرفرات وvirtualization",
+                service5Desc: "Windows Server وActive Directory وHyper-V أو VMware: سيرفرات جديدة، ترحيل، وتنظيف بيئات محدش وثّقها.",
+                service6Title: "باك أب واسترجاع",
+                service6Desc: "Veeam مع اختبار استرجاع. نجاح العملية مش الهدف، الهدف إن الملف يرجع والجهاز يقوم.",
+                service7Title: "أمن سيبراني",
+                service7Desc: "حماية الأجهزة، تصفية الإيميل، صلاحيات مكتوبة، وتوعية الموظفين باللي بيوصلهم.",
+                service8Title: "كاميرات وتحكم في الدخول",
+                service8Desc: "تركيب وإدارة كاميرات المراقبة وأنظمة الحضور والتحكم في الدخول.",
+                servicesNote: "كمان بنوفّر توريد الأجهزة والتراخيص.",
+                projectsTitle: "أول شهر معانا",
+                projectsSubtitle: "مش بنكتب أسماء عملاء. ده اللي بيحصل في أول شهر مع أي شركة جديدة.",
+                project1Title: "بنقرا اللي موجود",
+                project1Desc: "جرد للسيرفرات والشبكة والحسابات، ومقارنته باللي الشركة فاكرة إنه عندها.",
+                project1Tag1: "جرد",
+                project1Tag2: "حسابات",
+                project1Tag3: "أجهزة",
+                project2Title: "بنأمّن",
+                project2Desc: "صلاحيات الأدمن، حسابات الناس اللي مشيت، قواعد الجدار، والتحديثات المعلّقة.",
+                project2Tag1: "صلاحيات",
+                project2Tag2: "جدار حماية",
+                project2Tag3: "تحديثات",
+                project3Title: "بنجرّب استرجاع",
+                project3Desc: "ملف واحد بيترجع فعلًا، مش تقرير نجاح من برنامج الباك أب.",
+                project3Tag1: "باك أب",
+                project3Tag2: "استرجاع",
+                project3Tag3: "Veeam",
+                project4Title: "بنوثّق ونسلّم",
+                project4Desc: "مين بيتصل بمين وإمتى، وكل تغيير مكتوب ومينفعش يترجع من غير سجل.",
+                project4Tag1: "توثيق",
+                project4Tag2: "مسؤولية",
+                project4Tag3: "تسليم",
+                projectsNote: "بنشتغل مع عيادات، مكاتب، مدارس، ومصانع في القاهرة.",
+                contactTitle: "كلمنا",
+                contactSubtitle: "ابعتلنا وصف المشكلة على واتساب، وهنرد في نفس يوم العمل. لو عطل بيوقف شغل، اتصل.",
+                contactInfoTitle: "تواصل معانا",
+                contactInfoDesc: "مش لازم تعرف اسم المشكلة. ابعت اللي بيحصل وعدد المستخدمين، وإحنا نسأل الباقي.",
+                contactLocation: "العنوان",
+                contactLocationText: "مدينة نصر، القاهرة",
+                contactPhone: "التليفون",
+                contactEmail: "الإيميل",
+                contactHours: "ساعات العمل",
+                contactHoursText: "دعم على مدار الساعة. ساعات المكتب: الأحد للخميس، 9 صباحًا لـ6 مساءً بتوقيت القاهرة.",
+                contactFacebook: "ابعتلنا على فيسبوك",
+                contactWhatsapp: "كلمنا على واتساب",
+                contactCall: "اتصل بينا",
+                footerDesc: "بنية تحتية ودعم فني لشركات لحد 300 مستخدم في القاهرة: سيرفرات، شبكات، Microsoft 365، وباك أب متجرب.",
+                footerServices: "الخدمات",
+                footerService1: "دعم فني",
+                footerService2: "شبكات",
+                footerService3: "Microsoft 365",
+                footerService4: "باك أب",
+                footerLinks: "لينكات",
+                footerContact: "التواصل",
+                footerCopyright: "© 2026 IT CORE. جميع الحقوق محفوظة.",
+                alertSuccess: "شكرًا لك! تم إرسال رسالتك.",
             }
         };
     </script>
