@@ -11,6 +11,12 @@
     <meta property="og:locale" content="ar_EG">
     <meta property="og:url" content="https://www.itcore-eg.com/">
     <meta property="og:title" content="IT CORE | بنية تحتية ودعم فني في القاهرة">
+    <meta property="og:image" content="https://www.itcore-eg.com/og-image.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="IT CORE — Run · Protect · Build">
+    <meta name="twitter:image" content="https://www.itcore-eg.com/og-image.png">
     <meta property="og:description" content="سيرفرات، شبكات، Microsoft 365، نسخ احتياطي، ودعم على مدار الساعة لشركات وعيادات وأكاديميات في القاهرة.">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="IT CORE | بنية تحتية ودعم فني في القاهرة">
@@ -863,6 +869,17 @@
             .slider-arrow { display: none; }
             .btn-primary { max-width: 100%; }
         }
+
+        /* mobile: hero fits the first screen, dots reachable, contact buttons on one line */
+        @media (max-width: 900px) {
+            .hero-slider { height: 74vh; min-height: 430px; margin-top: 72px; }
+            .slide-content { align-items: flex-start; padding: 2.5rem 1.5rem 4.5rem; }
+            .slider-dots { bottom: 1.1rem; gap: 1rem; }
+            .slider-dots .dot { width: 14px; height: 14px; }
+            .contact-form > div { padding: 1.5rem !important; gap: 1rem !important; }
+            .contact-form button { padding: 1rem .9rem !important; font-size: 1rem !important; white-space: nowrap; }
+            .contact-form button i { font-size: 1.25rem !important; }
+        }
     </style>
 </head>
 <body>
@@ -1042,7 +1059,7 @@
                         <i class="fas fa-envelope"></i>
                     </div>
                     <h3 class="service-title" data-translate="service3Title">Microsoft 365</h3>
-                    <p class="service-description" data-translate="service3Desc">إعداد المستأجر وExchange Online وTeams والتراخيص، وسياسات دخول تمنع التصيّد.</p>
+                    <p class="service-description" data-translate="service3Desc">إعداد المستأجر وExchange Online وTeams والتراخيص، وسياسات دخول تقلل خطر التصيّد.</p>
                 </div>
 
                 <div class="service-card">
@@ -1074,7 +1091,7 @@
                         <i class="fas fa-shield-halved"></i>
                     </div>
                     <h3 class="service-title" data-translate="service7Title">أمن سيبراني</h3>
-                    <p class="service-description" data-translate="service7Desc">حماية الأجهزة، تصفية الإيميل، صلاحيات مكتوبة، وتوعية الموظفين باللي بيوصلهم.</p>
+                    <p class="service-description" data-translate="service7Desc">حماية الأجهزة، تصفية الإيميل، وصلاحيات مكتوبة.</p>
                 </div>
 
                 <div class="service-card">
@@ -1090,7 +1107,7 @@
                         <i class="fas fa-clipboard-list"></i>
                     </div>
                     <h3 class="service-title" data-translate="service9Title">أنظمة العيادات والأكاديميات</h3>
-                    <p class="service-description" data-translate="service9Desc">تركيب وضبط نظام يناسب شغلك: مواعيد، ملفات، حضور واشتراكات، وربطه بالسيرفر والنسخ الاحتياطي.</p>
+                    <p class="service-description" data-translate="service9Desc">تركيب وضبط الأنظمة اللي شغلك بيعتمد عليها: مواعيد، ملفات، حضور واشتراكات، وربطها بالسيرفر والنسخ الاحتياطي.</p>
                 </div>
             </div>
             <p class="services-note" data-translate="servicesNote">كمان بنوفّر توريد الأجهزة والتراخيص.</p>
@@ -1169,7 +1186,7 @@
             <div class="section-header">
                 <h2 class="section-title" data-translate="contactTitle">كلمنا</h2>
                 <div class="section-divider"></div>
-                <p class="section-subtitle" data-translate="contactSubtitle">ابعتلنا وصف المشكلة على واتساب، وهنرد في نفس يوم العمل. لو عطل بيوقف شغل، اتصل.</p>
+                <p class="section-subtitle" data-translate="contactSubtitle">ابعتلنا وصف المشكلة على واتساب، وهنرد في أقرب وقت في يوم العمل. لو عطل بيوقف شغل، اتصل.</p>
             </div>
 
             <div class="contact-grid">
@@ -1398,7 +1415,7 @@
                 service2Title: "Networks and firewall",
                 service2Desc: "FortiGate, VLAN and Wi-Fi designed, configured and documented, with rules written down before they change.",
                 service3Title: "Microsoft 365",
-                service3Desc: "Tenant setup and hygiene for Exchange Online, Teams and licensing, plus sign-in policies that keep phishing out.",
+                service3Desc: "Tenant setup and hygiene for Exchange Online, Teams and licensing, plus sign-in policies that reduce the risk of phishing.",
                 service4Title: "Endpoint management",
                 service4Desc: "Laptops and phones enrolled and compliant, apps deployed, and a remote wipe for devices that leave.",
                 service5Title: "Servers and virtualisation",
@@ -1406,9 +1423,9 @@
                 service6Title: "Backup and recovery",
                 service6Desc: "Veeam with tested restores. A successful job is not the point; the file coming back and the machine booting is.",
                 service7Title: "Cybersecurity",
-                service7Desc: "Endpoint protection, email filtering, written permissions, and staff awareness for what lands in their inbox.",
+                service7Desc: "Endpoint protection, email filtering, and written permissions.",
                 service8Title: "CCTV and access control",
-                service8Desc: "Surveillance cameras, attendance systems and access control, installed and managed.", service9Title: "Clinic and academy systems", service9Desc: "An installed and configured system that fits the work: appointments, records, attendance and subscriptions, tied into your server and backups.",
+                service8Desc: "Surveillance cameras, attendance systems and access control, installed and managed.", service9Title: "Clinic and academy systems", service9Desc: "Installing and configuring the systems the work depends on: appointments, records, attendance and subscriptions, tied into your server and backups.",
                 servicesNote: "We also supply hardware and licences.",
                 projectsTitle: "The first month",
                 projectsSubtitle: "Here is what happens in the first month.",
@@ -1434,7 +1451,7 @@
                 project4Tag3: "Handover",
                 projectsNote: "We work with clinics, offices, schools, factories and academies in Cairo.",
                 contactTitle: "Contact",
-                contactSubtitle: "Send the problem on WhatsApp and we reply the same working day. If it is stopping work, call.",
+                contactSubtitle: "Send the problem on WhatsApp and we reply as early as we can that working day. If it is stopping work, call.",
                 contactInfoTitle: "Get in touch",
                 contactInfoDesc: "You do not need the technical name for it. Send what happens and how many users you have; we will ask the rest.",
                 contactLocation: "Our location",
@@ -1494,7 +1511,7 @@
                 service2Title: "شبكات وجدار حماية",
                 service2Desc: "تصميم وتنفيذ وإدارة شبكات FortiGate وVLAN وWi-Fi، والقواعد مكتوبة قبل ما تتغير.",
                 service3Title: "Microsoft 365",
-                service3Desc: "إعداد المستأجر وExchange Online وTeams والتراخيص، وسياسات دخول تمنع التصيّد.",
+                service3Desc: "إعداد المستأجر وExchange Online وTeams والتراخيص، وسياسات دخول تقلل خطر التصيّد.",
                 service4Title: "إدارة الأجهزة",
                 service4Desc: "لابتوبات وموبايلات مسجّلة ومتوافقة، توزيع تطبيقات، ومسح عن بعد للجهاز اللي بيتسيب.",
                 service5Title: "سيرفرات وvirtualization",
@@ -1502,11 +1519,11 @@
                 service6Title: "نسخ احتياطي واسترجاع",
                 service6Desc: "Veeam مع اختبار استرجاع. نجاح العملية مش الهدف، الهدف إن الملف يرجع والجهاز يقوم.",
                 service7Title: "أمن سيبراني",
-                service7Desc: "حماية الأجهزة، تصفية الإيميل، صلاحيات مكتوبة، وتوعية الموظفين باللي بيوصلهم.",
+                service7Desc: "حماية الأجهزة، تصفية الإيميل، وصلاحيات مكتوبة.",
                 service8Title: "كاميرات وتحكم في الدخول",
                 service8Desc: "تركيب وإدارة كاميرات المراقبة وأنظمة الحضور والتحكم في الدخول.",
                 service9Title: "أنظمة العيادات والأكاديميات",
-                service9Desc: "تركيب وضبط نظام يناسب شغلك: مواعيد، ملفات، حضور واشتراكات، وربطه بالسيرفر والنسخ الاحتياطي.",
+                service9Desc: "تركيب وضبط الأنظمة اللي شغلك بيعتمد عليها: مواعيد، ملفات، حضور واشتراكات، وربطها بالسيرفر والنسخ الاحتياطي.",
                 servicesNote: "كمان بنوفّر توريد الأجهزة والتراخيص.",
                 projectsTitle: "أول شهر معانا",
                 projectsSubtitle: "ده اللي بيحصل في أول شهر مع أي شركة جديدة.",
@@ -1532,7 +1549,7 @@
                 project4Tag3: "تسليم",
                 projectsNote: "بنشتغل مع عيادات، مكاتب، مدارس، مصانع، وأكاديميات في القاهرة.",
                 contactTitle: "كلمنا",
-                contactSubtitle: "ابعتلنا وصف المشكلة على واتساب، وهنرد في نفس يوم العمل. لو عطل بيوقف شغل، اتصل.",
+                contactSubtitle: "ابعتلنا وصف المشكلة على واتساب، وهنرد في أقرب وقت في يوم العمل. لو عطل بيوقف شغل، اتصل.",
                 contactInfoTitle: "تواصل معانا",
                 contactInfoDesc: "مش لازم تعرف اسم المشكلة. ابعت اللي بيحصل وعدد المستخدمين، وإحنا نسأل الباقي.",
                 contactLocation: "العنوان",
