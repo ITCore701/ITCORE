@@ -1210,89 +1210,178 @@
     </section>
 
     <!-- Contact Section -->
-    <section id="contact" class="contact-section">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title" data-translate="contactTitle">كلمنا</h2>
-                <div class="section-divider"></div>
-                <p class="section-subtitle" data-translate="contactSubtitle">ابعتلنا وصف المشكلة على واتساب، وهنرد في أقرب وقت في يوم العمل. لو عطل بيوقف شغل، اتصل.</p>
+<section id="contact" class="contact-section">
+    <style>
+        #contact .cf-actions { display: flex; flex-direction: column; gap: 1.5rem; }
+        #contact .cf-btn { width: 100%; color: #fff; border: none; padding: 1.25rem 2rem; font-family: inherit; font-size: 1.2rem; font-weight: 700; border-radius: 15px; cursor: pointer; transition: all 0.3s ease; display: flex; align-items: center; justify-content: center; gap: 1rem; }
+        #contact .cf-btn:hover { transform: translateY(-5px); }
+        #contact .cf-btn i { font-size: 1.8rem; }
+        #contact .cf-btn-fb { background: linear-gradient(135deg, #1877f2 0%, #0d5dbf 100%); box-shadow: 0 10px 30px rgba(24, 119, 242, 0.3); }
+        #contact .cf-btn-fb:hover { box-shadow: 0 15px 40px rgba(24, 119, 242, 0.5); }
+        #contact .cf-btn-wa { background: linear-gradient(135deg, #25d366 0%, #1da851 100%); box-shadow: 0 10px 30px rgba(37, 211, 102, 0.3); }
+        #contact .cf-btn-wa:hover { box-shadow: 0 15px 40px rgba(37, 211, 102, 0.5); }
+        #contact .cf-btn-call { background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%); box-shadow: 0 10px 30px rgba(31, 211, 192, 0.3); }
+        #contact .cf-btn-call:hover { box-shadow: 0 15px 40px rgba(31, 211, 192, 0.5); }
+        #contact .cf-divider { display: flex; align-items: center; gap: 1rem; margin: 2rem 0 1.5rem; color: rgba(255, 255, 255, 0.45); font-size: 0.9rem; }
+        #contact .cf-divider::before, #contact .cf-divider::after { content: ''; flex: 1; height: 1px; background: rgba(255, 255, 255, 0.15); }
+        #contact .cf-form { display: flex; flex-direction: column; gap: 1.15rem; }
+        #contact .cf-intro { margin: 0 0 0.35rem; color: rgba(255, 255, 255, 0.75); font-size: 1rem; line-height: 1.8; }
+        #contact .cf-field { display: flex; flex-direction: column; gap: 0.45rem; }
+        #contact .cf-label { color: #fff; font-size: 0.95rem; font-weight: 600; }
+        #contact .cf-req { color: var(--primary); }
+        #contact .cf-field input, #contact .cf-field select, #contact .cf-field textarea { width: 100%; padding: 0.85rem 1rem; border-radius: 10px; border: 1px solid rgba(255, 255, 255, 0.18); background: rgba(255, 255, 255, 0.05); color: #fff; font-family: inherit; font-size: 1rem; line-height: 1.5; transition: border-color 0.2s, box-shadow 0.2s; }
+        #contact .cf-field input:focus, #contact .cf-field select:focus, #contact .cf-field textarea:focus { outline: none; border-color: var(--primary); box-shadow: 0 0 0 3px rgba(31, 211, 192, 0.15); }
+        #contact .cf-field select { appearance: none; -webkit-appearance: none; background-image: linear-gradient(45deg, transparent 50%, rgba(255, 255, 255, 0.6) 50%), linear-gradient(135deg, rgba(255, 255, 255, 0.6) 50%, transparent 50%); background-position: calc(100% - 20px) 50%, calc(100% - 15px) 50%; background-size: 5px 5px, 5px 5px; background-repeat: no-repeat; padding-right: 2.5rem; }
+        [dir="rtl"] #contact .cf-field select { background-position: 20px 50%, 15px 50%; padding-right: 1rem; padding-left: 2.5rem; }
+        #contact .cf-field option { background: var(--dark-bg); color: #fff; }
+        #contact .cf-field textarea { resize: vertical; min-height: 7rem; }
+        #contact .cf-submit { margin-top: 0.4rem; width: 100%; border: none; border-radius: 15px; padding: 1.1rem 2rem; font-family: inherit; font-size: 1.1rem; font-weight: 700; color: #fff; background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%); box-shadow: 0 10px 30px rgba(31, 211, 192, 0.25); cursor: pointer; transition: all 0.3s ease; }
+        #contact .cf-submit:hover { transform: translateY(-2px); box-shadow: 0 15px 40px rgba(31, 211, 192, 0.45); }
+        #contact .cf-consent { margin: 0.2rem 0 0; font-size: 0.85rem; line-height: 1.8; color: rgba(255, 255, 255, 0.55); }
+        #contact .cf-success { margin-top: 1.25rem; padding: 1rem 1.25rem; border-radius: 12px; background: rgba(31, 211, 192, 0.12); border: 1px solid rgba(31, 211, 192, 0.4); color: #fff; font-size: 0.95rem; line-height: 1.8; }
+        @media (max-width: 768px) {
+            #contact .contact-form { padding: 1.5rem; }
+            #contact .cf-btn { font-size: 1rem; padding: 1rem 0.9rem; }
+            #contact .cf-btn i { font-size: 1.25rem; }
+            #contact .cf-divider { margin: 1.5rem 0 1.25rem; }
+        }
+    </style>
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title" data-translate="contactTitle">كلمنا</h2>
+            <div class="section-divider"></div>
+            <p class="section-subtitle" data-translate="contactSubtitle">ابعتلنا وصف المشكلة على واتساب، وهنرد عليك في أقرب وقت ممكن. لو عطل بيوقف شغل، اتصل.</p>
+        </div>
+
+        <div class="contact-grid">
+            <div class="contact-info">
+                <h3 data-translate="contactInfoTitle">تواصل معانا</h3>
+                <p data-translate="contactInfoDesc">مش لازم تعرف اسم المشكلة. ابعت اللي بيحصل وعدد المستخدمين، وإحنا نسأل الباقي.</p>
+
+                <div class="contact-items">
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="contact-details">
+                            <h4 data-translate="contactLocation">العنوان</h4>
+                            <p data-translate="contactLocationText">مدينة نصر، القاهرة</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                        <div class="contact-details">
+                            <h4 data-translate="contactPhone">التليفون</h4>
+                            <p><a href="https://wa.me/201095363315" target="_blank" style="color: rgba(255, 255, 255, 0.7); text-decoration: none; transition: color 0.2s;">+20 109 536 3315</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div class="contact-details">
+                            <h4 data-translate="contactEmail">الإيميل</h4>
+                            <p><a href="mailto:Info@itcore-eg.com" style="color: rgba(255, 255, 255, 0.7); text-decoration: none; transition: color 0.2s;">Info@itcore-eg.com</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-clock"></i></div>
+                        <div class="contact-details">
+                            <h4 data-translate="contactHours">ساعات العمل</h4>
+                            <p data-translate="contactHoursText">دعم على مدار الساعة. ساعات المكتب: الأحد للخميس، 9 صباحًا لـ6 مساءً بتوقيت القاهرة.</p>
+                        </div>
+                    </div>
+                </div>
             </div>
 
-            <div class="contact-grid">
-                <div class="contact-info">
-                    <h3 data-translate="contactInfoTitle">تواصل معانا</h3>
-                    <p data-translate="contactInfoDesc">مش لازم تعرف اسم المشكلة. ابعت اللي بيحصل وعدد المستخدمين، وإحنا نسأل الباقي.</p>
-
-                    <div class="contact-items">
-                        <div class="contact-item">
-                            <div class="contact-icon">
-                                <i class="fas fa-map-marker-alt"></i>
-                            </div>
-                            <div class="contact-details">
-                                <h4 data-translate="contactLocation">العنوان</h4>
-                                <p data-translate="contactLocationText">مدينة نصر، القاهرة</p>
-                            </div>
-                        </div>
-
-                        <div class="contact-item">
-                            <div class="contact-icon">
-                                <i class="fas fa-phone"></i>
-                            </div>
-                            <div class="contact-details">
-                                <h4 data-translate="contactPhone">التليفون</h4>
-                                <p><a href="https://wa.me/201095363315" target="_blank" style="color: rgba(255, 255, 255, 0.7); text-decoration: none; transition: color 0.2s;">+20 109 536 3315</a></p>
-                            </div>
-                        </div>
-
-                        <div class="contact-item">
-                            <div class="contact-icon">
-                                <i class="fas fa-envelope"></i>
-                            </div>
-                            <div class="contact-details">
-                                <h4 data-translate="contactEmail">الإيميل</h4>
-                                <p><a href="mailto:Info@itcore-eg.com" style="color: rgba(255, 255, 255, 0.7); text-decoration: none; transition: color 0.2s;">Info@itcore-eg.com</a></p>
-                            </div>
-                        </div>
-
-                        <div class="contact-item">
-                            <div class="contact-icon">
-                                <i class="fas fa-clock"></i>
-                            </div>
-                            <div class="contact-details">
-                                <h4 data-translate="contactHours">ساعات العمل</h4>
-                                <p data-translate="contactHoursText">دعم على مدار الساعة. ساعات المكتب: الأحد للخميس، 9 صباحًا لـ6 مساءً بتوقيت القاهرة.</p>
-                            </div>
-                        </div>
-                    </div>
+            <div class="contact-form">
+                <div class="cf-actions">
+                    <a href="https://www.facebook.com/people/IT-Core/61577376717146/" target="_blank" style="text-decoration: none;">
+                        <button type="button" class="cf-btn cf-btn-fb">
+                            <i class="fab fa-facebook"></i>
+                            <span data-translate="contactFacebook">ابعتلنا على فيسبوك</span>
+                        </button>
+                    </a>
+                    <a href="https://wa.me/201095363315" target="_blank" style="text-decoration: none;">
+                        <button type="button" class="cf-btn cf-btn-wa">
+                            <i class="fab fa-whatsapp"></i>
+                            <span data-translate="contactWhatsapp">كلمنا على واتساب</span>
+                        </button>
+                    </a>
+                    <a href="tel:+201095363315" style="text-decoration: none;">
+                        <button type="button" class="cf-btn cf-btn-call">
+                            <i class="fas fa-phone-alt"></i>
+                            <span data-translate="contactCall">اتصل بينا</span>
+                        </button>
+                    </a>
                 </div>
 
-                <div class="contact-form">
-                    <div style="display: flex; flex-direction: column; gap: 1.5rem; padding: 2.5rem;">
-                        <a href="https://www.facebook.com/people/IT-Core/61577376717146/" target="_blank" style="text-decoration: none;">
-                            <button style="width: 100%; background: linear-gradient(135deg, #1877f2 0%, #0d5dbf 100%); color: white; border: none; padding: 1.25rem 2rem; font-size: 1.2rem; font-weight: 700; border-radius: 15px; cursor: pointer; transition: all 0.3s ease; display: flex; align-items: center; justify-content: center; gap: 1rem; box-shadow: 0 10px 30px rgba(24, 119, 242, 0.3);" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 15px 40px rgba(24, 119, 242, 0.5)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 10px 30px rgba(24, 119, 242, 0.3)';">
-                                <i class="fab fa-facebook" style="font-size: 1.8rem;"></i>
-                                <span data-translate="contactFacebook">ابعتلنا على فيسبوك</span>
-                            </button>
-                        </a>
+                <div class="cf-divider"><span data-translate="contactOrSend">أو ابعتلنا من هنا</span></div>
 
-                        <a href="https://wa.me/201095363315" target="_blank" style="text-decoration: none;">
-                            <button style="width: 100%; background: linear-gradient(135deg, #25d366 0%, #1da851 100%); color: white; border: none; padding: 1.25rem 2rem; font-size: 1.2rem; font-weight: 700; border-radius: 15px; cursor: pointer; transition: all 0.3s ease; display: flex; align-items: center; justify-content: center; gap: 1rem; box-shadow: 0 10px 30px rgba(37, 211, 102, 0.3);" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 15px 40px rgba(37, 211, 102, 0.5)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 10px 30px rgba(37, 211, 102, 0.3)';">
-                                <i class="fab fa-whatsapp" style="font-size: 1.8rem;"></i>
-                                <span data-translate="contactWhatsapp">كلمنا على واتساب</span>
-                            </button>
-                        </a>
+                <!-- action + hidden fields: keep the endpoint and honeypot from the deploy commit unchanged -->
+                <form class="cf-form" action="https://formsubmit.co/Info@itcore-eg.com" method="POST">
+                    <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_subject" value="رسالة جديدة من موقع IT CORE">
+                    <input type="hidden" name="_next" value="https://www.itcore-eg.com/?sent=1#contact">
+                    <p class="cf-intro" data-translate="contactFormIntro">ابعتلنا التفاصيل، وهنرد عليك على الإيميل أو الواتس في أقرب وقت.</p>
 
-                        <a href="tel:+201095363315" style="text-decoration: none;">
-                            <button style="width: 100%; background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%); color: white; border: none; padding: 1.25rem 2rem; font-size: 1.2rem; font-weight: 700; border-radius: 15px; cursor: pointer; transition: all 0.3s ease; display: flex; align-items: center; justify-content: center; gap: 1rem; box-shadow: 0 10px 30px rgba(31, 211, 192, 0.3);" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 15px 40px rgba(31, 211, 192, 0.5)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 10px 30px rgba(31, 211, 192, 0.3)';">
-                                <i class="fas fa-phone-alt" style="font-size: 1.8rem;"></i>
-                                <span data-translate="contactCall">اتصل بينا</span>
-                            </button>
-                        </a>
+                    <div class="cf-field">
+                        <label class="cf-label" for="cf-name"><span data-translate="cfName">الاسم</span> <span class="cf-req">*</span></label>
+                        <input id="cf-name" name="name" type="text" autocomplete="name" required>
                     </div>
-                </div>
+
+                    <div class="cf-field">
+                        <label class="cf-label" for="cf-phone"><span data-translate="cfPhone">رقم الموبايل (واتساب)</span> <span class="cf-req">*</span></label>
+                        <input id="cf-phone" name="phone" type="tel" autocomplete="tel" dir="ltr" required>
+                    </div>
+
+                    <div class="cf-field">
+                        <label class="cf-label" for="cf-email"><span data-translate="cfEmail">الإيميل</span> <span class="cf-req">*</span></label>
+                        <input id="cf-email" name="email" type="email" autocomplete="email" dir="ltr" required>
+                    </div>
+
+                    <div class="cf-field">
+                        <label class="cf-label" for="cf-company"><span data-translate="cfCompany">اسم الشركة</span> <span class="cf-req">*</span></label>
+                        <input id="cf-company" name="company" type="text" autocomplete="organization" required>
+                    </div>
+
+                    <div class="cf-field">
+                        <label class="cf-label" for="cf-need"><span data-translate="cfNeed">إيه اللي محتاجه؟</span> <span class="cf-req">*</span></label>
+                        <select id="cf-need" name="need" required>
+                            <option value="" selected data-translate="cfNeedPlaceholder">اختار…</option>
+                            <option value="outage" data-translate="cfNeedOutage">عطل شغال دلوقتي</option>
+                            <option value="support" data-translate="cfNeedSupport">دعم ومتابعة دورية</option>
+                            <option value="server-network" data-translate="cfNeedServer">سيرفر أو شبكة جديدة</option>
+                            <option value="m365" data-translate="cfNeedM365">Microsoft 365</option>
+                            <option value="backup" data-translate="cfNeedBackup">نسخ احتياطي</option>
+                            <option value="quote" data-translate="cfNeedQuote">عرض سعر أو استشارة</option>
+                        </select>
+                    </div>
+
+                    <div class="cf-field">
+                        <label class="cf-label" for="cf-message"><span data-translate="cfMessage">اكتب اللي بيحصل</span> <span class="cf-req">*</span></label>
+                        <textarea id="cf-message" name="message" rows="5" required></textarea>
+                    </div>
+
+                    <button type="submit" class="cf-submit"><span data-translate="cfSubmit">ابعت الرسالة</span></button>
+                    <p class="cf-consent" data-translate="cfConsent">بإرسالك الرسالة، أنت توافق على استخدام بياناتك للرد على طلبك فقط. لا نشاركها مع أي جهة أخرى.</p>
+                </form>
+
+                <div class="cf-success" id="cfSuccess" style="display:none" data-translate="cfSuccess">وصلتنا رسالتك. هنرد عليك على الإيميل أو الواتس اللي كتبته.</div>
             </div>
         </div>
-    </section>
+    </div>
+    <script>
+    (function () {
+        if (new URLSearchParams(window.location.search).get('sent') !== '1') return;
+        var el = document.getElementById('cfSuccess');
+        if (!el) return;
+        el.style.display = 'block';
+        el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    })();
+    </script>
+</section>
+
 
     <!-- Footer -->
     <footer class="footer">
@@ -1481,7 +1570,7 @@
                 project4Tag3: "Handover",
                 projectsNote: "We work with clinics, offices, schools, factories and academies in Cairo.",
                 contactTitle: "Contact",
-                contactSubtitle: "Send the problem on WhatsApp and we reply as early as we can that working day. If it is stopping work, call.",
+                contactSubtitle: "Send the problem on WhatsApp and we will reply as soon as we can. If it is stopping work, call.",
                 contactInfoTitle: "Get in touch",
                 contactInfoDesc: "You do not need the technical name for it. Send what happens and how many users you have; we will ask the rest.",
                 contactLocation: "Our location",
@@ -1493,6 +1582,24 @@
                 contactFacebook: "Message us on Facebook",
                 contactWhatsapp: "Chat on WhatsApp",
                 contactCall: "Call us",
+                contactOrSend: "Or send it from here",
+                contactFormIntro: "Send us the details and we will reply on your email or WhatsApp as soon as we can.",
+                cfName: "Name",
+                cfPhone: "Mobile number (WhatsApp)",
+                cfEmail: "Email",
+                cfCompany: "Company",
+                cfNeed: "What do you need?",
+                cfNeedPlaceholder: "Select…",
+                cfNeedOutage: "A problem right now",
+                cfNeedSupport: "Ongoing IT support",
+                cfNeedServer: "New server or network",
+                cfNeedM365: "Microsoft 365",
+                cfNeedBackup: "Backup",
+                cfNeedQuote: "Quote or advice",
+                cfMessage: "Tell us what is happening",
+                cfSubmit: "Send message",
+                cfConsent: "By sending this message you agree that we use your details only to reply to your request. We do not share them with anyone else.",
+                cfSuccess: "Message received. We will reply on the email or WhatsApp number you gave.",
                 footerDesc: "IT infrastructure and support for companies, clinics and academies in Cairo: servers, networks, Microsoft 365, and tested backups.",
                 footerServices: "Services",
                 footerService1: "IT support",
@@ -1580,7 +1687,7 @@
                 project4Tag3: "تسليم",
                 projectsNote: "بنشتغل مع عيادات، مكاتب، مدارس، مصانع، وأكاديميات في القاهرة.",
                 contactTitle: "كلمنا",
-                contactSubtitle: "ابعتلنا وصف المشكلة على واتساب، وهنرد في أقرب وقت في يوم العمل. لو عطل بيوقف شغل، اتصل.",
+                contactSubtitle: "ابعتلنا وصف المشكلة على واتساب، وهنرد عليك في أقرب وقت ممكن. لو عطل بيوقف شغل، اتصل.",
                 contactInfoTitle: "تواصل معانا",
                 contactInfoDesc: "مش لازم تعرف اسم المشكلة. ابعت اللي بيحصل وعدد المستخدمين، وإحنا نسأل الباقي.",
                 contactLocation: "العنوان",
@@ -1592,6 +1699,24 @@
                 contactFacebook: "ابعتلنا على فيسبوك",
                 contactWhatsapp: "كلمنا على واتساب",
                 contactCall: "اتصل بينا",
+                contactOrSend: "أو ابعتلنا من هنا",
+                contactFormIntro: "ابعتلنا التفاصيل، وهنرد عليك على الإيميل أو الواتس في أقرب وقت.",
+                cfName: "الاسم",
+                cfPhone: "رقم الموبايل (واتساب)",
+                cfEmail: "الإيميل",
+                cfCompany: "اسم الشركة",
+                cfNeed: "إيه اللي محتاجه؟",
+                cfNeedPlaceholder: "اختار…",
+                cfNeedOutage: "عطل شغال دلوقتي",
+                cfNeedSupport: "دعم ومتابعة دورية",
+                cfNeedServer: "سيرفر أو شبكة جديدة",
+                cfNeedM365: "Microsoft 365",
+                cfNeedBackup: "نسخ احتياطي",
+                cfNeedQuote: "عرض سعر أو استشارة",
+                cfMessage: "اكتب اللي بيحصل",
+                cfSubmit: "ابعت الرسالة",
+                cfConsent: "بإرسالك الرسالة، أنت توافق على استخدام بياناتك للرد على طلبك فقط. لا نشاركها مع أي جهة أخرى.",
+                cfSuccess: "وصلتنا رسالتك. هنرد عليك على الإيميل أو الواتس اللي كتبته.",
                 footerDesc: "بنية تحتية ودعم فني لشركات وعيادات وأكاديميات في القاهرة: سيرفرات، شبكات، Microsoft 365، ونسخ احتياطي متجرب.",
                 footerServices: "الخدمات",
                 footerService1: "دعم فني",
