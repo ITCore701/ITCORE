@@ -895,6 +895,8 @@
             .contact-form button i { font-size: 1.25rem !important; }
         }
     </style>
+    <!-- ANALYTICS SLOT: Google Analytics 4 (gtag.js) goes here once a property exists. Do not install a counter or fire any event before that. -->
+    <!-- META PIXEL SLOT: Meta (Facebook) pixel base code goes here once an ad plan is confirmed. Do not install a pixel or fire any event before that. -->
 </head>
 <body>
     <!-- Navbar -->
@@ -1249,7 +1251,7 @@
         <div class="section-header">
             <h2 class="section-title" data-translate="contactTitle">كلمنا</h2>
             <div class="section-divider"></div>
-            <p class="section-subtitle" data-translate="contactSubtitle">ابعتلنا وصف المشكلة على واتساب، وهنرد عليك في أقرب وقت ممكن. لو عطل بيوقف شغل، اتصل.</p>
+            <p class="section-subtitle" data-translate="contactSubtitle">ابعتلنا وصف المشكلة على واتساب، أو من الفورم تحت. لو عطل بيوقف شغل، اتصل.</p>
         </div>
 
         <div class="contact-grid">
@@ -1285,8 +1287,8 @@
                     <div class="contact-item">
                         <div class="contact-icon"><i class="fas fa-clock"></i></div>
                         <div class="contact-details">
-                            <h4 data-translate="contactHours">ساعات العمل</h4>
-                            <p data-translate="contactHoursText">دعم على مدار الساعة. ساعات المكتب: الأحد للخميس، 9 صباحًا لـ6 مساءً بتوقيت القاهرة.</p>
+                            <h4 data-translate="contactHours">الدعم</h4>
+                            <p data-translate="contactHoursText">دعم على مدار الساعة، 24/7. ساعات المكتب: الأحد للخميس، 9 صباحًا لـ6 مساءً بتوقيت القاهرة.</p>
                         </div>
                     </div>
                 </div>
@@ -1320,6 +1322,7 @@
                 <form class="cf-form" action="https://formsubmit.co/Info@itcore-eg.com" method="POST">
                     <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
                     <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_template" value="table">
                     <input type="hidden" name="_subject" value="رسالة جديدة من موقع IT CORE">
                     <input type="hidden" name="_next" value="https://www.itcore-eg.com/?sent=1#contact">
                     <p class="cf-intro" data-translate="contactFormIntro">ابعتلنا التفاصيل، وهنرد عليك على الإيميل أو الواتس في أقرب وقت.</p>
@@ -1366,7 +1369,7 @@
                     <p class="cf-consent" data-translate="cfConsent">بإرسالك الرسالة، أنت توافق على استخدام بياناتك للرد على طلبك فقط. لا نشاركها مع أي جهة أخرى.</p>
                 </form>
 
-                <div class="cf-success" id="cfSuccess" style="display:none" data-translate="cfSuccess">وصلتنا رسالتك. هنرد عليك على الإيميل أو الواتس اللي كتبته.</div>
+                <div class="cf-success" id="cfSuccess" style="display:none" data-translate="cfSuccess">وصلتنا رسالتك. هنرد عليك على الإيميل أو الواتس في أقرب وقت.</div>
             </div>
         </div>
     </div>
@@ -1569,15 +1572,15 @@
                 project4Tag3: "Handover",
                 projectsNote: "We work with clinics, offices, schools, factories and academies in Cairo.",
                 contactTitle: "Contact",
-                contactSubtitle: "Send the problem on WhatsApp and we will reply as soon as we can. If it is stopping work, call.",
+                contactSubtitle: "Send the problem on WhatsApp, or from the form below. If it is stopping work, call.",
                 contactInfoTitle: "Get in touch",
                 contactInfoDesc: "You do not need the technical name for it. Send what happens and how many users you have; we will ask the rest.",
                 contactLocation: "Our location",
                 contactLocationText: "Nasr City, Cairo",
                 contactPhone: "Phone",
                 contactEmail: "Email",
-                contactHours: "Hours",
-                contactHoursText: "On call 24/7. Office hours Sunday to Thursday, 9am to 6pm, Cairo time.",
+                contactHours: "Support",
+                contactHoursText: "24/7 support. Office hours Sunday to Thursday, 9am to 6pm, Cairo time.",
                 contactFacebook: "Message us on Facebook",
                 contactWhatsapp: "Chat on WhatsApp",
                 contactCall: "Call us",
@@ -1598,7 +1601,7 @@
                 cfMessage: "Tell us what is happening",
                 cfSubmit: "Send message",
                 cfConsent: "By sending this message you agree that we use your details only to reply to your request. We do not share them with anyone else.",
-                cfSuccess: "Message received. We will reply on the email or WhatsApp number you gave.",
+                cfSuccess: "Message received. We will reply on your email or WhatsApp as soon as we can.",
                 footerDesc: "IT infrastructure and support for companies, clinics and academies in Cairo: servers, networks, Microsoft 365, and tested backups.",
                 footerServices: "Services",
                 footerService1: "IT support",
@@ -1686,15 +1689,15 @@
                 project4Tag3: "تسليم",
                 projectsNote: "بنشتغل مع عيادات، مكاتب، مدارس، مصانع، وأكاديميات في القاهرة.",
                 contactTitle: "كلمنا",
-                contactSubtitle: "ابعتلنا وصف المشكلة على واتساب، وهنرد عليك في أقرب وقت ممكن. لو عطل بيوقف شغل، اتصل.",
+                contactSubtitle: "ابعتلنا وصف المشكلة على واتساب، أو من الفورم تحت. لو عطل بيوقف شغل، اتصل.",
                 contactInfoTitle: "تواصل معانا",
                 contactInfoDesc: "مش لازم تعرف اسم المشكلة. ابعت اللي بيحصل وعدد المستخدمين، وإحنا نسأل الباقي.",
                 contactLocation: "العنوان",
                 contactLocationText: "مدينة نصر، القاهرة",
                 contactPhone: "التليفون",
                 contactEmail: "الإيميل",
-                contactHours: "ساعات العمل",
-                contactHoursText: "دعم على مدار الساعة. ساعات المكتب: الأحد للخميس، 9 صباحًا لـ6 مساءً بتوقيت القاهرة.",
+                contactHours: "الدعم",
+                contactHoursText: "دعم على مدار الساعة، 24/7. ساعات المكتب: الأحد للخميس، 9 صباحًا لـ6 مساءً بتوقيت القاهرة.",
                 contactFacebook: "ابعتلنا على فيسبوك",
                 contactWhatsapp: "كلمنا على واتساب",
                 contactCall: "اتصل بينا",
@@ -1715,7 +1718,7 @@
                 cfMessage: "اكتب اللي بيحصل",
                 cfSubmit: "ابعت الرسالة",
                 cfConsent: "بإرسالك الرسالة، أنت توافق على استخدام بياناتك للرد على طلبك فقط. لا نشاركها مع أي جهة أخرى.",
-                cfSuccess: "وصلتنا رسالتك. هنرد عليك على الإيميل أو الواتس اللي كتبته.",
+                cfSuccess: "وصلتنا رسالتك. هنرد عليك على الإيميل أو الواتس في أقرب وقت.",
                 footerDesc: "بنية تحتية ودعم فني لشركات وعيادات وأكاديميات في القاهرة: سيرفرات، شبكات، Microsoft 365، ونسخ احتياطي متجرب.",
                 footerServices: "الخدمات",
                 footerService1: "دعم فني",
