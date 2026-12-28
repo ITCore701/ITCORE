@@ -25,7 +25,9 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@100;200;300;400;500;600;700&family=Cairo:wght@200;300;400;600;700;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="icon" type="image/jpeg" href="https://i.postimg.cc/FztCXZhr/Whats-App-Image-2025-10-04-at-1-59-02-AM.jpg">
+    <link rel="icon" type="image/png" sizes="32x32" href="icon-32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="icon-180.png">
 
     <style>
         * {
@@ -127,6 +129,13 @@
             object-fit: cover;
             border-radius: 50%;
             border: 2px solid var(--primary);
+        }
+
+        .logo-mark {
+            height: 52px;
+            width: auto;
+            flex-shrink: 0;
+            display: block;
         }
 
         .logo-text {
@@ -915,6 +924,7 @@
     <nav class="navbar">
         <div class="navbar-container">
             <div class="logo">
+                <img src="itcore-mark-neon.svg" alt="IT CORE" class="logo-mark" width="52" height="52">
                 <div class="logo-text">
                     <span class="logo-name" data-translate="logoName">IT CORE</span>
                     <div class="logo-subtitle" data-translate="logoSubtitle">Run · Protect · Build</div>
